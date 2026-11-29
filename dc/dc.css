@@ -463,3 +463,11 @@ html .chips span{background:rgba(14,16,40,.66)!important;background-image:none!i
   animation:none!important;transform:none!important;translate:none!important;transition:background-color .2s,border-color .2s!important}
 .badge:hover,.badge:active,.gbtn:hover,.store:hover,.fin a:hover{transform:none!important;translate:none!important}
 nav .logo,nav .logo img{translate:none!important}
+/* 29.11.2026 (Mariusz: "wszystkie App Store przyciski nie mogą się ruszać na każdej stronie"): whatever holds an App Store badge
+   holds still too — the camps' cards (no fly-in, no tilt, no parallax), the hero's buttons (no drift or fade while scrolling),
+   the offer and every revealed block with a badge; the badges themselves never pop, lift or follow the pointer */
+html .camp .card,html.mo .camp.in .card{animation:none!important;transform:none!important;translate:none!important;opacity:1!important}
+html .camp .card>.row,html.mo .camp.in .card>.row,html.mo .camp.in .card .row>*{animation:none!important;transform:none!important;translate:none!important}
+html .hero .cta,html .hero.app .l>.cta{transform:none!important;translate:none!important;opacity:1!important;animation:none!important}
+html .rv:has(.badge),html.mo .rv.in:has(.badge),html .offer:has(.badge),html .macbtn{animation:none!important;transform:none!important;translate:none!important;opacity:1!important}
+html .badge,html .badge img,html a[href*="apps.apple.com"]{animation:none!important;transform:none!important;translate:none!important}
