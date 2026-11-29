@@ -425,15 +425,19 @@ nav .logo,nav .logo img{animation:none!important;transition:none!important;trans
 .fin>a.badge{padding:0;background:none;border:0;border-radius:11px}
 /* 29.11.2026 (Mariusz): every Mac screen on the site sits in a MacBook Pro in space gray — black glass bezel with the camera,
    an aluminium rim, and the base below; the window itself is untouched (video loops keep playing inside it) */
-html .macwin{position:relative;overflow:visible!important;border-radius:0!important;background:none!important;box-shadow:none!important;isolation:isolate;margin:4.2% auto 7.4%}
-html .macwin img,html .macwin video{border-radius:.7% .7% 0 0/1.1% 1.1% 0 0}
-html .macwin::before{content:"";position:absolute;left:-2.4%;right:-2.4%;top:-4.2%;bottom:-3.6%;z-index:-1;border-radius:3.4%/5.4%;pointer-events:none;
-  background:radial-gradient(circle at 50% calc(2.1% + 1px),#36404d 0 2.6px,#14181d 3.4px,transparent 4px),linear-gradient(180deg,#111214,#070708);
-  box-shadow:0 0 0 1.5px #6b6e73,0 0 0 3px #3b3d41,0 0 0 3.5px rgba(0,0,0,.55),0 46px 80px -34px rgba(0,0,0,.75)}
+html .macwin{position:relative;overflow:visible!important;border-radius:0!important;background:none!important;box-shadow:none!important;isolation:isolate;margin:6.4% auto 7.4%}
+html .macwin img,html .macwin video{border-radius:0}
+/* the lid: black glass, the menu-bar band with the notch and its camera (MacBook Pro), an aluminium rim in space gray */
+html .macwin::before{content:"";position:absolute;left:-2.4%;right:-2.4%;top:-6%;bottom:-3.6%;z-index:-1;border-radius:3.4%/5.2%;pointer-events:none;
+  background:radial-gradient(circle at 50% 3.75%,#33404f 0 2.2px,#0d1116 2.9px,transparent 3.4px),
+             linear-gradient(#000,#000) 50% 2.07%/11% 3.47% no-repeat,
+             linear-gradient(#1c1d20,#1c1d20) 50% 2.07%/95.42% 3.47% no-repeat,
+             linear-gradient(180deg,#111214,#070708);
+  box-shadow:0 0 0 1.5px #6e7176,0 0 0 3px #3b3d41,0 0 0 3.5px rgba(0,0,0,.55),0 46px 80px -34px rgba(0,0,0,.75)}
 html .macwin::after{content:"";position:absolute;left:-8%;right:-8%;top:calc(103.6% + 1px);height:3.4%;min-height:9px;z-index:-1;pointer-events:none;
   border-radius:2px 2px 40% 40%/2px 2px 100% 100%;
   background:linear-gradient(90deg,transparent 43%,rgba(0,0,0,.32) 43.4%,rgba(0,0,0,.32) 56.6%,transparent 57%) top/100% 38% no-repeat,
              linear-gradient(180deg,#9a9da2 0,#6c6f74 22%,#4b4d52 60%,#2b2c30 100%);
   box-shadow:0 18px 30px -14px rgba(0,0,0,.7)}
-.camp .macwin video{border-radius:.7% .7% 0 0/1.1% 1.1% 0 0}
+.camp .macwin video{border-radius:0}
 html .sfimg .macwin{margin-left:8%;margin-right:8%}
