@@ -452,3 +452,8 @@ html .macwin.full::before{top:-1.15cqw;background:linear-gradient(180deg,#121315
 html .macwin.full img{border-radius:1.25cqw 1.25cqw .35cqw .35cqw}
 html .mf .macwin{margin:3.6% 7% 8.4%}
 html .mf .macwin img{border-radius:1.25cqw 1.25cqw .35cqw .35cqw}
+/* 29.11.2026 (Mariusz, every page): the logo, Search and the language button at the top never move — no arrival, no lift, no pull
+   towards the pointer; the short facts under an app's headline sit on dark glass with white letters so they read on any sky */
+nav .logo,nav .logo img,nav .rt>*,nav .rt .kbd,nav .rt .lang>button{animation:none!important;transition:background-color .2s!important;transform:none!important;translate:none!important}
+html .chips span{background:rgba(14,16,40,.66)!important;background-image:none!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important;
+  font-weight:500;text-shadow:none!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 6px 18px -10px rgba(0,0,0,.55)!important;opacity:1!important}
