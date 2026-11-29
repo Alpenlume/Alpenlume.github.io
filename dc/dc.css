@@ -424,13 +424,13 @@ nav .logo,nav .logo img{animation:none!important;transition:none!important;trans
 .fin>a{margin:0!important;height:52px;box-sizing:border-box;align-items:center}
 .fin>a.badge{padding:0;background:none;border:0;border-radius:11px}
 /* 29.11.2026 (Mariusz): every Mac screen on the site sits in a MacBook Pro in space gray, drawn after Apple's front view of the
-   14-inch MacBook Pro: a thin black bezel round the screen, the notch with its camera in the menu bar, "MacBook Pro" on the lower
-   bezel, an aluminium rim, and the Pro's thick, flat base with the thumb recess (not the Air's thin wedge). Sizes follow the
+   14-inch MacBook Pro: a thin black bezel round the screen, the notch with its camera in the menu bar, a plain lower bezel (no
+   product name — Mariusz 29.11), an aluminium rim, and the Pro's thick, flat base with the thumb recess (not the Air's thin wedge). Sizes follow the
    window's own width (cqw), so the laptop keeps its proportions everywhere; the window itself is untouched. */
 html .macwin{position:relative;overflow:visible!important;border-radius:0!important;background:none!important;box-shadow:none!important;isolation:isolate;
   container-type:inline-size;margin:5.2% auto 8.6%}
 html .macwin img,html .macwin video{border-radius:0}
-html .macwin::before{content:"MacBook Pro";position:absolute;left:-2.05cqw;right:-2.05cqw;top:-3.75cqw;bottom:-3.1cqw;z-index:-1;pointer-events:none;
+html .macwin::before{content:"";position:absolute;left:-2.05cqw;right:-2.05cqw;top:-3.75cqw;bottom:-3.1cqw;z-index:-1;pointer-events:none;
   display:flex;align-items:flex-end;justify-content:center;padding-bottom:.92cqw;box-sizing:border-box;
   font:500 1.12cqw/1 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;letter-spacing:.04em;color:#7b7e84;
   border-radius:2.7cqw 2.7cqw 1.1cqw 1.1cqw;
