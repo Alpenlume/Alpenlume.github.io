@@ -423,21 +423,32 @@ nav .logo,nav .logo img{animation:none!important;transition:none!important;trans
 .fin>a,.fin>a img{animation:none!important;transition:none!important;transform:none!important}
 .fin>a{margin:0!important;height:52px;box-sizing:border-box;align-items:center}
 .fin>a.badge{padding:0;background:none;border:0;border-radius:11px}
-/* 29.11.2026 (Mariusz): every Mac screen on the site sits in a MacBook Pro in space gray — black glass bezel with the camera,
-   an aluminium rim, and the base below; the window itself is untouched (video loops keep playing inside it) */
-html .macwin{position:relative;overflow:visible!important;border-radius:0!important;background:none!important;box-shadow:none!important;isolation:isolate;margin:6.4% auto 7.4%}
+/* 29.11.2026 (Mariusz): every Mac screen on the site sits in a MacBook Pro in space gray, drawn after Apple's front view of the
+   14-inch MacBook Pro: a thin black bezel round the screen, the notch with its camera in the menu bar, "MacBook Pro" on the lower
+   bezel, an aluminium rim, and the Pro's thick, flat base with the thumb recess (not the Air's thin wedge). Sizes follow the
+   window's own width (cqw), so the laptop keeps its proportions everywhere; the window itself is untouched. */
+html .macwin{position:relative;overflow:visible!important;border-radius:0!important;background:none!important;box-shadow:none!important;isolation:isolate;
+  container-type:inline-size;margin:5.2% auto 8.6%}
 html .macwin img,html .macwin video{border-radius:0}
-/* the lid: black glass, the menu-bar band with the notch and its camera (MacBook Pro), an aluminium rim in space gray */
-html .macwin::before{content:"";position:absolute;left:-2.4%;right:-2.4%;top:-6%;bottom:-3.6%;z-index:-1;border-radius:3.4%/5.2%;pointer-events:none;
-  background:radial-gradient(circle at 50% 3.75%,#33404f 0 2.2px,#0d1116 2.9px,transparent 3.4px),
-             linear-gradient(#000,#000) 50% 2.07%/11% 3.47% no-repeat,
-             linear-gradient(#1c1d20,#1c1d20) 50% 2.07%/95.42% 3.47% no-repeat,
-             linear-gradient(180deg,#111214,#070708);
-  box-shadow:0 0 0 1.5px #6e7176,0 0 0 3px #3b3d41,0 0 0 3.5px rgba(0,0,0,.55),0 46px 80px -34px rgba(0,0,0,.75)}
-html .macwin::after{content:"";position:absolute;left:-8%;right:-8%;top:calc(103.6% + 1px);height:3.4%;min-height:9px;z-index:-1;pointer-events:none;
-  border-radius:2px 2px 40% 40%/2px 2px 100% 100%;
-  background:linear-gradient(90deg,transparent 43%,rgba(0,0,0,.32) 43.4%,rgba(0,0,0,.32) 56.6%,transparent 57%) top/100% 38% no-repeat,
-             linear-gradient(180deg,#9a9da2 0,#6c6f74 22%,#4b4d52 60%,#2b2c30 100%);
-  box-shadow:0 18px 30px -14px rgba(0,0,0,.7)}
+html .macwin::before{content:"MacBook Pro";position:absolute;left:-2.05cqw;right:-2.05cqw;top:-3.75cqw;bottom:-3.1cqw;z-index:-1;pointer-events:none;
+  display:flex;align-items:flex-end;justify-content:center;padding-bottom:.92cqw;box-sizing:border-box;
+  font:500 1.12cqw/1 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;letter-spacing:.04em;color:#7b7e84;
+  border-radius:2.7cqw 2.7cqw 1.1cqw 1.1cqw;
+  background:radial-gradient(circle at 50% 2.55cqw,#3a4757 0 .3cqw,#0c1015 .4cqw,transparent .48cqw),
+             linear-gradient(#000,#000) 50% 1.45cqw/11.5cqw 2.3cqw no-repeat,
+             linear-gradient(#1b1c1f,#1b1c1f) 50% 1.45cqw/calc(100% - 4.1cqw) 2.3cqw no-repeat,
+             linear-gradient(180deg,#121315,#08080a);
+  box-shadow:0 0 0 .2cqw #8a8d92,0 0 0 .42cqw #505257,0 0 0 .5cqw rgba(0,0,0,.6),0 4cqw 7cqw -3cqw rgba(0,0,0,.7)}
+html .macwin::after{content:"";position:absolute;left:-3.9cqw;right:-3.9cqw;top:calc(100% + 3.1cqw + .5cqw);height:2.95cqw;z-index:-1;pointer-events:none;
+  border-radius:.35cqw .35cqw 1cqw 1cqw;
+  background:linear-gradient(180deg,rgba(255,255,255,.0),rgba(0,0,0,.28)) 50% 0/15cqw 1.05cqw no-repeat,
+             linear-gradient(#c3c5c9,#c3c5c9) 50% 0/15.6cqw .14cqw no-repeat,
+             linear-gradient(180deg,#b9bcc1 0,#8d9095 6%,#6c6f74 22%,#56585d 55%,#3e4044 88%,#2c2d30 100%);
+  box-shadow:inset 0 .12cqw 0 rgba(255,255,255,.55),inset 0 -.18cqw 0 rgba(0,0,0,.35),0 1.4cqw 2.4cqw -1.2cqw rgba(0,0,0,.75)}
 .camp .macwin video{border-radius:0}
-html .sfimg .macwin{margin-left:8%;margin-right:8%}
+html .sfimg .macwin{margin-left:6%;margin-right:6%}
+/* pictures that are a whole Mac screen (menu bar and notch included): the lid's bezel only, thin at the top so the notch meets it */
+html .macwin.full::before{top:-1.15cqw;background:linear-gradient(180deg,#121315,#08080a)}
+html .macwin.full img{border-radius:1.25cqw 1.25cqw .35cqw .35cqw}
+html .mf .macwin{margin:3.6% 7% 8.4%}
+html .mf .macwin img{border-radius:1.25cqw 1.25cqw .35cqw .35cqw}
