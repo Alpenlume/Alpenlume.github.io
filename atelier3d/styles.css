@@ -2427,3 +2427,11 @@ body.stage-dark-hero .site-header.in-hero .lang-trigger {
 .wavedj-chamber .app-aux-links a:hover {
   color: #ffffff;
 }
+
+/* screens open the app page */
+article .real-iphone, article .real-mac, article .real-ipad-portrait, article .real-watch, #wavedj-chamber .real-iphone, #wavedj-chamber .real-mac, #wavedj-chamber .real-ipad-portrait { cursor: pointer; }
+.tour-pill-btn { font-weight: 700 !important; }
+/* small phones: keep the page inside the screen */
+@media (max-width: 600px) {
+  .nav-shell .nav-actions .btn-primary { display: none; }
+}

@@ -28,22 +28,50 @@ export const APPS = [
     tagline: {
       en: 'Pro photo editor & 35mm / 120 film negative lab',
       pl: 'Profesjonalny edytor zdjęć i laboratorium negatywów 35mm / 120',
-      de: 'Pro-Fotoeditor & Labor für 35mm- und 120-Filmnegative'
+      de: 'Pro-Fotoeditor & Labor für 35mm- und 120-Filmnegative',
+      fr: 'Éditeur photo pro & laboratoire de négatifs 35 mm / 120',
+      it: 'Editor fotografico professionale e laboratorio per negativi 35mm / 120',
+      es: 'Editor fotográfico profesional y laboratorio de negativos de 35 mm / 120',
+      ru: 'Профессиональный редактор фото и лаборатория негативов 35 мм / 120',
+      el: 'Επαγγελματικός επεξεργαστής φωτογραφιών & εργαστήριο αρνητικών φιλμ 35mm / 120',
+      ja: 'プロ向け写真編集 & 35mm / 120 フィルムネガラボ',
+      zh: '专业照片编辑器 & 35mm / 120 胶片底片实验室'
     },
     job: {
       en: 'Edit RAW photos & 35mm negatives',
       pl: 'Edytuj zdjęcia i negatywy 35mm',
-      de: 'RAW-Fotos & 35mm-Negative entwickeln'
+      de: 'RAW-Fotos & 35mm-Negative entwickeln',
+      fr: 'Retouchez photos RAW & négatifs 35 mm',
+      it: 'Modifica foto RAW e negativi 35mm',
+      es: 'Edita fotos RAW y negativos de 35 mm',
+      ru: 'Редактирование RAW-фото и негативов 35 мм',
+      el: 'Επεξεργαστείτε φωτογραφίες RAW & αρνητικά 35mm',
+      ja: 'RAW 写真と 35mm ネガを編集',
+      zh: '编辑 RAW 照片与 35mm 底片'
     },
     summary: {
       en: 'Auto Adjust, four colour wheels, tone curve, graduated & radial masks, dust removal and instant C-41 / B&W negative inversion. One purchase unlocks iPhone, iPad and Mac.',
       pl: 'Auto Adjust, cztery koła barw, krzywa tonalna, filtry połówkowe, usuwanie kurzu oraz wywoływanie negatywów. Jeden zakup odblokowuje iPhone, iPad i Mac.',
-      de: 'Auto-Anpassung, vier Farbräder, Gradationskurve, Verlaufsfilter, Staubentfernung und Filmnegativ-Umwandlung. Ein Kauf schaltet iPhone, iPad und Mac frei.'
+      de: 'Auto-Anpassung, vier Farbräder, Gradationskurve, Verlaufsfilter, Staubentfernung und Filmnegativ-Umwandlung. Ein Kauf schaltet iPhone, iPad und Mac frei.',
+      fr: 'Réglage auto, quatre roues chromatiques, courbe de tons, masques dégradés et radiaux, élimination des poussières et inversion instantanée des négatifs C-41 / N&B. Un seul achat débloque iPhone, iPad et Mac.',
+      it: 'Regolazione automatica, quattro ruote cromatiche, curva tonale, maschere sfumate e radiali, rimozione della polvere e inversione istantanea dei negativi C-41 / B/N. Un solo acquisto sblocca iPhone, iPad e Mac.',
+      es: 'Ajuste automático, cuatro ruedas de color, curva tonal, máscaras degradadas y radiales, eliminación de polvo e inversión instantánea de negativos C-41 / blanco y negro. Una sola compra desbloquea iPhone, iPad y Mac.',
+      ru: 'Автонастройка, четыре цветовых колеса, кривая тона, градиентные и радиальные маски, удаление пыли и мгновенная инверсия негативов C-41 / ч/б. Одна покупка открывает iPhone, iPad и Mac.',
+      el: 'Αυτόματη προσαρμογή, τέσσερις τροχοί χρώματος, καμπύλη τόνων, κλιμακούμενες & ακτινικές μάσκες, αφαίρεση σκόνης και άμεση αντιστροφή αρνητικών C-41 / ασπρόμαυρων. Μία αγορά ξεκλειδώνει iPhone, iPad και Mac.',
+      ja: 'Auto Adjust、4 つのカラーホイール、トーンカーブ、グラデーション＆円形マスク、ダスト除去、C-41 / 白黒ネガの即時反転。1 回の購入で iPhone、iPad、Mac が使えます。',
+      zh: '自动调整、四个色轮、色调曲线、渐变与径向蒙版、除尘，以及即时 C-41 / 黑白底片反转。一次购买即可解锁 iPhone、iPad 和 Mac。'
     },
     offer: {
       en: '3 free days · One purchase: iPhone, iPad & Mac',
       pl: '3 dni za darmo · Jeden zakup: iPhone, iPad i Mac',
-      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Mac'
+      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Mac',
+      fr: '3 jours gratuits · Un seul achat : iPhone, iPad & Mac',
+      it: '3 giorni gratuiti · Un acquisto: iPhone, iPad e Mac',
+      es: '3 días gratis · Una compra: iPhone, iPad y Mac',
+      ru: '3 дня бесплатно · Одна покупка: iPhone, iPad и Mac',
+      el: '3 δωρεάν ημέρες · Μία αγορά: iPhone, iPad & Mac',
+      ja: '3日間無料 · 1 回の購入で iPhone、iPad、Mac',
+      zh: '3 天免费 · 一次购买：iPhone、iPad 与 Mac'
     }
   },
   {
@@ -66,22 +94,50 @@ export const APPS = [
     tagline: {
       en: 'Documents (.docx), PDF studio, permanent redaction & scanner',
       pl: 'Dokumenty (.docx), edycja i trwała anonimizacja PDF oraz skaner',
-      de: 'Dokumente (.docx), PDF-Studio, echtes Schwärzen & Scanner'
+      de: 'Dokumente (.docx), PDF-Studio, echtes Schwärzen & Scanner',
+      fr: 'Documents (.docx), studio PDF, caviardage définitif et scanner',
+      it: 'Documenti (.docx), studio PDF, oscuramento permanente e scanner',
+      es: 'Documentos (.docx), estudio de PDF, censura permanente y escáner',
+      ru: 'Документы (.docx), работа с PDF, необратимое закрашивание и сканер',
+      el: 'Έγγραφα (.docx), στούντιο PDF, μόνιμη αφαίρεση περιεχομένου & σαρωτής',
+      ja: '文書（.docx）、PDF スタジオ、完全な墨消し、スキャナー',
+      zh: '文档 (.docx)、PDF 工作室、永久涂黑与扫描仪'
     },
     job: {
       en: 'Write .docx, sign & redact PDFs',
       pl: 'Pisz .docx, podpisuj i zamazuj PDF',
-      de: '.docx schreiben, PDFs signieren & schwärzen'
+      de: '.docx schreiben, PDFs signieren & schwärzen',
+      fr: 'Rédigez en .docx, signez et caviardez vos PDF',
+      it: 'Scrivi .docx, firma e oscura PDF',
+      es: 'Escribe .docx, firma y censura PDF',
+      ru: 'Пишите .docx, подписывайте и закрашивайте PDF',
+      el: 'Γράψτε .docx, υπογράψτε & αφαιρέστε περιεχόμενο από PDF',
+      ja: '.docx の作成、PDF への署名と墨消し',
+      zh: '撰写 .docx，签署并涂黑 PDF'
     },
     summary: {
       en: 'Write on real paper sheets, sign PDFs from a photo, permanently burn in redactions so hidden text cannot be extracted, and convert files offline on iPhone, iPad and Mac.',
       pl: 'Pisz na prawdziwych arkuszach, podpisuj PDF-y ze zdjęcia, trwale wypalaj zamazania tekstu poufnego i konwertuj pliki offline na iPhonie, iPadzie i Macu.',
-      de: 'Auf echten Seiten schreiben, PDFs per Foto unterschreiben, vertrauliche Stellen dauerhaft einbrennen und Dateien offline auf iPhone, iPad und Mac umwandeln.'
+      de: 'Auf echten Seiten schreiben, PDFs per Foto unterschreiben, vertrauliche Stellen dauerhaft einbrennen und Dateien offline auf iPhone, iPad und Mac umwandeln.',
+      fr: 'Rédigez sur de vraies feuilles, signez des PDF à partir d’une photo, intégrez définitivement les caviardages pour que le texte masqué ne puisse pas être extrait, et convertissez vos fichiers hors ligne sur iPhone, iPad et Mac.',
+      it: 'Scrivi su veri fogli di carta, firma i PDF da una foto, applica in modo permanente le oscurature perché il testo nascosto non possa essere estratto e converti i file offline su iPhone, iPad e Mac.',
+      es: 'Escribe en hojas de papel de verdad, firma PDF a partir de una foto, aplica censuras permanentes para que el texto oculto no pueda extraerse y convierte archivos sin conexión en iPhone, iPad y Mac.',
+      ru: 'Пишите на настоящих листах, подписывайте PDF по фото, необратимо закрашивайте фрагменты, чтобы скрытый текст нельзя было извлечь, и конвертируйте файлы офлайн на iPhone, iPad и Mac.',
+      el: 'Γράψτε σε πραγματικά φύλλα χαρτιού, υπογράψτε PDF από φωτογραφία, εφαρμόστε μόνιμα αφαιρέσεις ώστε το κρυφό κείμενο να μην μπορεί να εξαχθεί και μετατρέψτε αρχεία εκτός σύνδεσης σε iPhone, iPad και Mac.',
+      ja: '実際の用紙に書くように文書を作成し、写真から PDF に署名し、隠れた文字を抽出できないよう墨消しを完全に焼き込み、iPhone、iPad、Mac でオフラインのままファイルを変換します。',
+      zh: '在真实纸张版式中撰写文档，用照片签署 PDF，永久烧录涂黑内容使隐藏文字无法提取，并在 iPhone、iPad 和 Mac 上离线转换文件。'
     },
     offer: {
       en: '3 free days · One purchase: iPhone, iPad & Mac',
       pl: '3 dni za darmo · Jeden zakup: iPhone, iPad i Mac',
-      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Mac'
+      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Mac',
+      fr: '3 jours gratuits · Un seul achat : iPhone, iPad & Mac',
+      it: '3 giorni gratuiti · Un acquisto: iPhone, iPad e Mac',
+      es: '3 días gratis · Una compra: iPhone, iPad y Mac',
+      ru: '3 дня бесплатно · Одна покупка: iPhone, iPad и Mac',
+      el: '3 δωρεάν ημέρες · Μία αγορά: iPhone, iPad & Mac',
+      ja: '3日間無料 · 1 回の購入で iPhone、iPad、Mac',
+      zh: '3 天免费 · 一次购买：iPhone、iPad 与 Mac'
     }
   },
   {
@@ -103,22 +159,50 @@ export const APPS = [
     tagline: {
       en: 'Chord charts, instant key transpose & live stage setlists',
       pl: 'Śpiewnik akordów, transpozycja jednym dotknięciem i setlisty na scenę',
-      de: 'Akkordblätter, sofortiges Transponieren & Bühnen-Setlisten'
+      de: 'Akkordblätter, sofortiges Transponieren & Bühnen-Setlisten',
+      fr: 'Grilles d’accords, transposition instantanée & setlists de scène en direct',
+      it: 'Spartiti con accordi, trasposizione istantanea e scalette dal vivo',
+      es: 'Cifrados, transposición instantánea y setlists en directo',
+      ru: 'Аккордовые листы, мгновенное транспонирование и сет-листы для сцены',
+      el: 'Φύλλα συγχορδιών, άμεση μεταφορά τονικότητας & ζωντανές λίστες σκηνής',
+      ja: 'コード譜、即時キー変換、ライブのステージ用セットリスト',
+      zh: '和弦谱、即时调式转换与现场歌单'
     },
     job: {
       en: 'Transpose chords & stage setlists',
       pl: 'Transponuj akordy i setlisty',
-      de: 'Akkorde transponieren & Setlisten'
+      de: 'Akkorde transponieren & Setlisten',
+      fr: 'Transposez accords & setlists de scène',
+      it: 'Trasponi accordi e scalette',
+      es: 'Transpón acordes y setlists',
+      ru: 'Транспонирование аккордов и сет-листы',
+      el: 'Μεταφορά συγχορδιών & λίστες σκηνής',
+      ja: 'コードの移調とステージ用セットリスト',
+      zh: '和弦移调与现场歌单'
     },
     summary: {
       en: 'Turn any photographed sheet, PDF or text into a clean syllable-aligned chord chart. Transpose in one tap, suggest capo shapes and turn pages by pedal or MIDI.',
       pl: 'Zamień zdjęcie kartki, PDF lub tekst w czytelny zapis akordów nad sylabami. Zmieniaj tonację jednym ruchem i graj na żywo na iPhonie, iPadzie i Macu.',
-      de: 'Foto, PDF oder Text wird zum sauberen Akkordblatt über jeder Silbe. Tonart mit einem Tipp wechseln, Kapo-Vorschläge und Seitenwechsel per Pedal oder MIDI.'
+      de: 'Foto, PDF oder Text wird zum sauberen Akkordblatt über jeder Silbe. Tonart mit einem Tipp wechseln, Kapo-Vorschläge und Seitenwechsel per Pedal oder MIDI.',
+      fr: 'Transformez toute partition photographiée, tout PDF ou tout texte en grille d’accords nette, alignée sur les syllabes. Transposez d’une pression, suggérez des positions de capodastre et tournez les pages à la pédale ou en MIDI.',
+      it: 'Trasforma qualsiasi foglio fotografato, PDF o testo in uno spartito di accordi pulito e allineato alle sillabe. Trasponi con un tocco, suggerisci posizioni del capotasto e gira le pagine con pedale o MIDI.',
+      es: 'Convierte cualquier hoja fotografiada, PDF o texto en una cifra limpia alineada con las sílabas. Transpón con un toque, sugiere posiciones de cejilla y pasa páginas con pedal o MIDI.',
+      ru: 'Превратите любой сфотографированный лист, PDF или текст в аккуратную аккордовую схему с выравниванием по слогам. Транспонируйте в одно касание, подсказывайте аппликатуры каподастра и листайте страницы педалью или по MIDI.',
+      el: 'Μετατρέψτε οποιοδήποτε φωτογραφημένο φύλλο, PDF ή κείμενο σε καθαρό φύλλο συγχορδιών ευθυγραμμισμένο με τις συλλαβές. Μεταφορά με ένα πάτημα, προτάσεις σχημάτων καποτάστου και γύρισμα σελίδων με πεντάλ ή MIDI.',
+      ja: '撮影した楽譜、PDF、テキストを、音節に揃った見やすいコード譜に変換。ワンタップで移調し、カポの形を提案し、フットペダルや MIDI でページをめくれます。',
+      zh: '将任意拍摄的乐谱、PDF 或文本转换为整洁的音节对齐和弦谱。一键移调，推荐变调夹指型，并通过脚踏板或 MIDI 翻页。'
     },
     offer: {
       en: '3 free days · One purchase: iPhone, iPad & Mac',
       pl: '3 dni za darmo · Jeden zakup: iPhone, iPad i Mac',
-      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Mac'
+      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Mac',
+      fr: '3 jours gratuits · Un seul achat : iPhone, iPad & Mac',
+      it: '3 giorni gratuiti · Un acquisto: iPhone, iPad e Mac',
+      es: '3 días gratis · Una compra: iPhone, iPad y Mac',
+      ru: '3 дня бесплатно · Одна покупка: iPhone, iPad и Mac',
+      el: '3 δωρεάν ημέρες · Μία αγορά: iPhone, iPad & Mac',
+      ja: '3日間無料 · 1 回の購入で iPhone、iPad、Mac',
+      zh: '3 天免费 · 一次购买：iPhone、iPad 与 Mac'
     }
   },
   {
@@ -139,22 +223,50 @@ export const APPS = [
     tagline: {
       en: 'Scale venue floor plans, LiDAR scan & one-tap guest seating',
       pl: 'Sala weselna w skali, skan LiDAR i automatyczne sadzanie gości',
-      de: 'Maßstabsgetreuer Saalplan, LiDAR-Scan & automatische Sitzordnung'
+      de: 'Maßstabsgetreuer Saalplan, LiDAR-Scan & automatische Sitzordnung',
+      fr: 'Plans de salle à l’échelle, scan LiDAR & placement des invités en un geste',
+      it: 'Planimetrie in scala, scansione LiDAR e disposizione ospiti con un tocco',
+      es: 'Planos a escala, escaneo LiDAR y asignación de invitados de un toque',
+      ru: 'Планы зала в масштабе, сканирование LiDAR и рассадка гостей в одно касание',
+      el: 'Κλιμακωτές κατόψεις χώρων, σάρωση LiDAR & τοποθέτηση καλεσμένων με ένα πάτημα',
+      ja: '会場の間取りを実寸で、LiDAR スキャン、ワンタップのゲスト席次',
+      zh: '按比例绘制场地平面图、LiDAR 扫描与一键宾客排座'
     },
     job: {
       en: 'Seat wedding guests to scale',
       pl: 'Rozsadź gości weselnych w skali',
-      de: 'Hochzeitstische im Maßstab planen'
+      de: 'Hochzeitstische im Maßstab planen',
+      fr: 'Placez les invités de mariage à l’échelle',
+      it: 'Disponi gli ospiti in scala',
+      es: 'Sienta a los invitados a escala',
+      ru: 'Рассадка гостей в масштабе',
+      el: 'Τοποθετήστε τους καλεσμένους του γάμου σε κλίμακα',
+      ja: '披露宴のゲストを実寸で配席',
+      zh: '按比例为婚礼宾客排座'
     },
     summary: {
       en: 'Draw your real wedding room to scale or scan it with LiDAR, auto-seat households harmoniously, print place cards & kitchen sheets, and run an entrance Mac display.',
       pl: 'Narysuj prawdziwą salę w skali lub zeskanuj ją LiDAR-em, rozsadź gości z poszanowaniem rodzin, wydrukuj winietki i postaw Maca przy wejściu.',
-      de: 'Zeichne den echten Saal im Maßstab oder scanne ihn per LiDAR, setze Haushalte automatisch zusammen und drucke Tischkarten sowie Küchenpläne als PDF.'
+      de: 'Zeichne den echten Saal im Maßstab oder scanne ihn per LiDAR, setze Haushalte automatisch zusammen und drucke Tischkarten sowie Küchenpläne als PDF.',
+      fr: 'Dessinez votre vraie salle de mariage à l’échelle ou scannez-la avec LiDAR, placez les foyers harmonieusement en automatique, imprimez marque-places et fiches cuisine, et affichez un écran d’entrée sur Mac.',
+      it: 'Disegna la sala del tuo matrimonio in scala reale o scansionala con il LiDAR, distribuisci le famiglie in modo armonioso, stampa segnaposto e schede cucina e usa uno schermo Mac all\'ingresso.',
+      es: 'Dibuja la sala de tu boda a escala o escanéala con LiDAR, asigna las familias de forma armoniosa, imprime tarjetas de asiento y hojas de cocina y usa una pantalla de Mac en la entrada.',
+      ru: 'Нарисуйте зал для свадьбы в масштабе или отсканируйте его с LiDAR, гармонично рассадите семьи, распечатайте карточки мест и листы для кухни и запустите экран на Mac у входа.',
+      el: 'Σχεδιάστε την πραγματική αίθουσα του γάμου σε κλίμακα ή σαρώστε την με LiDAR, τοποθετήστε αρμονικά τις οικογένειες αυτόματα, εκτυπώστε καρτελάκια θέσεων & φύλλα κουζίνας και εμφανίστε μια οθόνη Mac στην είσοδο.',
+      ja: '実際の披露宴会場を実寸で描くか LiDAR でスキャンし、家族単位で調和よく自動配席、席札とキッチン用シートを印刷、入口の Mac ディスプレイも動かせます。',
+      zh: '按比例绘制真实的婚宴厅，或用 LiDAR 扫描；智能按家庭和谐排座，打印座位卡与厨房清单，并在入口处运行 Mac 显示屏。'
     },
     offer: {
       en: '3 free days · One purchase: iPhone, iPad & Mac',
       pl: '3 dni za darmo · Jeden zakup: iPhone, iPad i Mac',
-      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Mac'
+      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Mac',
+      fr: '3 jours gratuits · Un seul achat : iPhone, iPad & Mac',
+      it: '3 giorni gratuiti · Un acquisto: iPhone, iPad e Mac',
+      es: '3 días gratis · Una compra: iPhone, iPad y Mac',
+      ru: '3 дня бесплатно · Одна покупка: iPhone, iPad и Mac',
+      el: '3 δωρεάν ημέρες · Μία αγορά: iPhone, iPad & Mac',
+      ja: '3日間無料 · 1 回の購入で iPhone、iPad、Mac',
+      zh: '3 天免费 · 一次购买：iPhone、iPad 与 Mac'
     }
   },
   {
@@ -176,57 +288,50 @@ export const APPS = [
     tagline: {
       en: 'Beat-matched Flow player & 4-deck DJ Pro console for music you own',
       pl: 'Odtwarzacz Flow z przejściami w rytmie oraz 4-deckowa konsola DJ Pro',
-      de: 'Beat-synchroner Flow-Player & 4-Deck-DJ-Pro-Konsole für eigene Musik'
+      de: 'Beat-synchroner Flow-Player & 4-Deck-DJ-Pro-Konsole für eigene Musik',
+      fr: 'Lecteur Flow calé sur le tempo & console DJ Pro à 4 platines pour votre musique',
+      it: 'Player Flow sincronizzato sul beat e console DJ Pro a 4 deck per la tua musica',
+      es: 'Reproductor Flow sincronizado al beat y consola DJ Pro de 4 decks para tu música',
+      ru: 'Плеер Flow с синхронизацией по ритму и DJ Pro-пульт на 4 деки для вашей музыки',
+      el: 'Αναπαραγωγή Flow με ταύτιση ρυθμού & κονσόλα 4 δίσκων DJ Pro για τη μουσική σας',
+      ja: 'お手持ちの音楽のためのビートマッチ Flow プレーヤーと 4 デッキ DJ Pro コンソール',
+      zh: '为您自有音乐打造的节拍匹配 Flow 播放器与 4 台唱机 DJ Pro 控制台'
     },
     job: {
       en: 'Mix my own FLAC/MP3 music',
       pl: 'Miksuj własną muzykę FLAC/MP3',
-      de: 'Eigene FLAC/MP3-Musik mixen'
+      de: 'Eigene FLAC/MP3-Musik mixen',
+      fr: 'Mixez ma musique FLAC/MP3',
+      it: 'Mixa la mia musica FLAC/MP3',
+      es: 'Mezcla mi música FLAC/MP3',
+      ru: 'Микшируйте мою музыку FLAC/MP3',
+      el: 'Μίξτε τη δική μου μουσική FLAC/MP3',
+      ja: '自分の FLAC / MP3 音楽をミックス',
+      zh: '混合我自己的 FLAC/MP3 音乐'
     },
     summary: {
       en: 'Plays your own lossless and MP3 files with harmonic Camelot mixing, timed energy-arc sets that finish on the exact minute, or a full 2/4-deck Pro DJ console.',
       pl: 'Gra Twoją własną kolekcję muzyki z dopasowaniem tempa i tonacji Camelot, układa set co do minuty z łukiem energii lub otwiera pełną konsolę DJ Pro.',
-      de: 'Spielt deine eigenen FLAC-, ALAC- und MP3-Dateien mit harmonischen Übergängen im Takt, zeitgenauen Sets oder einer vollen 4-Deck-DJ-Konsole.'
+      de: 'Spielt deine eigenen FLAC-, ALAC- und MP3-Dateien mit harmonischen Übergängen im Takt, zeitgenauen Sets oder einer vollen 4-Deck-DJ-Konsole.',
+      fr: 'Lit vos fichiers sans perte et MP3 avec mixage harmonique Camelot, sets à arc d’énergie chronométrés qui se terminent à la minute près, ou une console DJ Pro complète à 2/4 platines.',
+      it: 'Riproduce i tuoi file lossless e MP3 con mix armonico Camelot, set con archi energetici a tempo che finiscono al minuto esatto, oppure una console DJ Pro completa a 2/4 deck.',
+      es: 'Reproduce tus archivos sin pérdida y MP3 con mezcla armónica Camelot, sets de arco energético con tiempo que terminan en el minuto exacto, o una consola DJ Pro completa de 2/4 decks.',
+      ru: 'Воспроизводит ваши файлы без потерь и MP3 с гармоничным микшированием Camelot, наборы с энергетической дугой по таймеру, которые заканчиваются в нужную минуту, или полноценный DJ Pro-пульт на 2/4 деки.',
+      el: 'Παίζει τα δικά σας αρχεία χωρίς απώλειες και MP3 με αρμονικό μείγμα Camelot, σετ ενέργειας με χρονισμό που τελειώνουν στο ακριβές λεπτό, ή μια πλήρη κονσόλα Pro DJ 2/4 δίσκων.',
+      ja: 'お手持ちのロスレスと MP3 ファイルを再生。ハーモニックな Camelot ミックス、正確な分数で終わる時間指定のエナジーアーク・セット、または本格的な 2/4 デッキの Pro DJ コンソールに対応。',
+      zh: '播放您自有的无损与 MP3 文件，支持和谐的 Camelot 混音、精确到分钟结束的定时能量弧组曲，或完整的 2/4 台唱机 Pro DJ 控制台。'
     },
     offer: {
       en: '3 free days · One-time purchase, zero subscription',
       pl: '3 dni za darmo · Jednorazowy zakup, zero abonamentu',
-      de: '3 Gratistage · Einmalkauf, kein Abo'
-    }
-  },
-  {
-    id: 'clmp',
-    tourPage: 'camera-light-meter-pro.html',
-    section: '#field-instruments',
-    name: 'Camera Light Meter Pro',
-    icon: `${P}atelier3d/icons/clmp.png`,
-    qr: `${P}atelier3d/qr/clmp.png`,
-    accent: '#E8532B',
-    hasMac: false,
-    devices: ['iPhone', 'iPad'],
-    url: 'https://apps.apple.com/app/id6834418811',
-    phoneScreen: `${P}atelier3d/screens/clmp-iphone.jpg`,
-    ipadScreen: `${P}atelier3d/screens/clmp-ipad.jpg`,
-    ipadLandscape: false,
-    tagline: {
-      en: 'Golden hour, Milky Way AR sky & film zone light meter',
-      pl: 'Planer złotej godziny, Droga Mleczna AR i światłomierz strefowy',
-      de: 'Goldene Stunde, Milchstraßen-AR & Zonen-Belichtungsmesser'
-    },
-    job: {
-      en: 'Plan golden hour & Milky Way',
-      pl: 'Zaplanuj złotą godzinę i film',
-      de: 'Goldene Stunde & Milchstraße planen'
-    },
-    summary: {
-      en: 'Know exact shutter & aperture before you leave, view sun, moon and Milky Way paths over the live camera, and check whether contrast fits 35mm or 120 film.',
-      pl: 'Sprawdź przysłonę i czas przed wyjściem, zobacz tor słońca, księżyca i Drogi Mlecznej na obrazie z kamery oraz zmierz rozpiętość tonalną pod film 35mm i 120.',
-      de: 'Kenne Blende und Zeit vor dem Aufbruch, sieh Sonne, Mond und Milchstraße live über dem Kamerabild und prüfe den Kontrastumfang für 35mm- oder 120-Film.'
-    },
-    offer: {
-      en: '3 free days · One purchase on iPhone & iPad',
-      pl: '3 dni za darmo · Jeden zakup na iPhone i iPad',
-      de: '3 Gratistage · Ein Kauf auf iPhone & iPad'
+      de: '3 Gratistage · Einmalkauf, kein Abo',
+      fr: '3 jours gratuits · Achat unique, zéro abonnement',
+      it: '3 giorni gratuiti · Acquisto una tantum, zero abbonamenti',
+      es: '3 días gratis · Compra única, cero suscripciones',
+      ru: '3 дня бесплатно · Разовая покупка, никаких подписок',
+      el: '3 δωρεάν ημέρες · Εφάπαξ αγορά, μηδέν συνδρομές',
+      ja: '3日間無料 · 1 回限りの購入、サブスクリプションなし',
+      zh: '3 天免费 · 一次性购买，零订阅'
     }
   },
   {
@@ -246,22 +351,50 @@ export const APPS = [
     tagline: {
       en: 'Speak the job on site, send a finished PDF quotation & invoice',
       pl: 'Podyktuj zlecenie u klienta i wyślij gotową wycenę oraz fakturę PDF',
-      de: 'Auftrag vor Ort einsprechen, fertiges PDF-Angebot & Rechnung senden'
+      de: 'Auftrag vor Ort einsprechen, fertiges PDF-Angebot & Rechnung senden',
+      fr: 'Dictez le chantier sur place, envoyez un devis PDF finalisé & une facture',
+      it: 'Detta il lavoro in cantiere, invia un preventivo PDF e una fattura',
+      es: 'Dicta el trabajo en obra y envía un presupuesto PDF y una factura',
+      ru: 'Продиктуйте работу на объекте и отправьте готовое PDF-предложение и счёт',
+      el: 'Πείτε τη δουλειά επιτόπου, στείλτε έτοιμη προσφορά PDF & τιμολόγιο',
+      ja: '現場で話すだけで、完成した PDF の見積書と請求書を送信',
+      zh: '现场口述工作内容，发送完成的 PDF 报价单与发票'
     },
     job: {
       en: 'Quote a job by voice on site',
       pl: 'Wyceń zlecenie głosem u klienta',
-      de: 'Angebot per Sprache vor Ort'
+      de: 'Angebot per Sprache vor Ort',
+      fr: 'Chiffrez un chantier à la voix sur place',
+      it: 'Preventiva un lavoro a voce sul posto',
+      es: 'Presupuesta un trabajo por voz en obra',
+      ru: 'Оценивайте работу голосом на объекте',
+      el: 'Προσφορά δουλειάς με φωνή επιτόπου',
+      ja: '現場で音声から見積もり',
+      zh: '现场语音报价'
     },
     summary: {
       en: 'Built for tradespeople, contractors and consultants who quote on site: dictate items, scan client details, verify profit margins and turn quotes into invoices.',
       pl: 'Dla wykonawców, serwisantów i doradców w terenie: powiedz zakres prac, zeskanuj dane klienta, sprawdź marżę i jednym ruchem wystaw fakturę.',
-      de: 'Für Handwerker und Dienstleister vor Ort: Positionen diktieren, Kundendaten scannen, Marge prüfen und Angebote sofort in Rechnungen verwandeln.'
+      de: 'Für Handwerker und Dienstleister vor Ort: Positionen diktieren, Kundendaten scannen, Marge prüfen und Angebote sofort in Rechnungen verwandeln.',
+      fr: 'Conçue pour les artisans, entrepreneurs et consultants qui établissent leurs devis sur place : dictez les prestations, scannez les coordonnées client, vérifiez les marges et transformez les devis en factures.',
+      it: 'Pensata per artigiani, imprenditori edili e consulenti che preventivano sul posto: detta le voci, scansiona i dati del cliente, verifica i margini di profitto e trasforma i preventivi in fatture.',
+      es: 'Pensada para profesionales de oficios, contratistas y consultores que presupuestan en obra: dicta las partidas, escanea los datos del cliente, verifica los márgenes de beneficio y convierte los presupuestos en facturas.',
+      ru: 'Создано для мастеров, подрядчиков и консультантов, которые оценивают работу на объекте: диктуйте позиции, сканируйте данные клиента, проверяйте маржу и превращайте коммерческие предложения в счета.',
+      el: 'Σχεδιασμένο για τεχνίτες, εργολάβους και συμβούλους που κάνουν προσφορές επιτόπου: υπαγορεύστε κονδύλια, σαρώστε στοιχεία πελατών, ελέγξτε τα περιθώρια κέρδους και μετατρέψτε τις προσφορές σε τιμολόγια.',
+      ja: '現場で見積もりを出す職人、請負業者、コンサルタント向け。項目を口述し、顧客情報をスキャンし、利益率を確認し、見積書を請求書に変換します。',
+      zh: '专为在现场报价的技术工人、承包商与顾问打造：口述项目、扫描客户信息、核算利润率，并将报价单转为发票。'
     },
     offer: {
       en: '3 free days · One purchase on iPhone & iPad',
       pl: '3 dni za darmo · Jeden zakup na iPhone i iPad',
-      de: '3 Gratistage · Ein Kauf auf iPhone & iPad'
+      de: '3 Gratistage · Ein Kauf auf iPhone & iPad',
+      fr: '3 jours gratuits · Un seul achat sur iPhone & iPad',
+      it: '3 giorni gratuiti · Un acquisto su iPhone e iPad',
+      es: '3 días gratis · Una compra en iPhone y iPad',
+      ru: '3 дня бесплатно · Одна покупка на iPhone и iPad',
+      el: '3 δωρεάν ημέρες · Μία αγορά σε iPhone & iPad',
+      ja: '3日間無料 · iPhone と iPad で 1 回の購入',
+      zh: '3 天免费 · iPhone 与 iPad 一次购买'
     }
   },
   {
@@ -283,22 +416,50 @@ export const APPS = [
     tagline: {
       en: 'Loyalty cards, gift balances & scannable Watch barcodes',
       pl: 'Karty lojalnościowe, bony podarunkowe i kody kreskowe na Apple Watch',
-      de: 'Kundenkarten, Guthaben & scannbare Barcodes auf der Apple Watch'
+      de: 'Kundenkarten, Guthaben & scannbare Barcodes auf der Apple Watch',
+      fr: 'Cartes de fidélité, soldes cadeaux & codes-barres scannables sur Watch',
+      it: 'Carte fedeltà, saldi regalo e codici a barre su Apple Watch',
+      es: 'Tarjetas de fidelidad, saldos de regalo y códigos de barras en Apple Watch',
+      ru: 'Карты лояльности, остатки подарочных карт и штрихкоды на Apple Watch',
+      el: 'Κάρτες πιστότητας, υπόλοιπα δωροκαρτών & σαρώσιμα barcode Watch',
+      ja: 'ポイントカード、ギフト残高、スキャン可能な Watch のバーコード',
+      zh: '会员卡、礼品卡余额与可扫描的手表条形码'
     },
     job: {
       en: 'Cards & barcodes on Apple Watch',
       pl: 'Karty i kody na Apple Watch',
-      de: 'Karten & Barcodes auf der Watch'
+      de: 'Karten & Barcodes auf der Watch',
+      fr: 'Cartes & codes-barres sur Apple Watch',
+      it: 'Carte e codici a barre su Apple Watch',
+      es: 'Tarjetas y códigos de barras en Apple Watch',
+      ru: 'Карты и штрихкоды на Apple Watch',
+      el: 'Κάρτες & barcode στο Apple Watch',
+      ja: 'Apple Watch のカードとバーコード',
+      zh: 'Apple Watch 上的卡片与条形码'
     },
     summary: {
       en: 'Every loyalty card, gift voucher and membership barcode on iPhone and Apple Watch — scale the barcode with the Digital Crown and get alerted before balances expire.',
       pl: 'Wszystkie karty, vouchery i bilety z prawdziwym kodem kreskowym na iPhonie i zegarku Apple Watch (powiększanym koronką Digital Crown) oraz alarmem ważności.',
-      de: 'Kundenkarten, Gutscheine und Tickets mit echtem Barcode auf iPhone und Apple Watch — per Digital Crown vergrößerbar, inklusive Ablauf-Erinnerung.'
+      de: 'Kundenkarten, Gutscheine und Tickets mit echtem Barcode auf iPhone und Apple Watch — per Digital Crown vergrößerbar, inklusive Ablauf-Erinnerung.',
+      fr: 'Chaque carte de fidélité, bon cadeau et code-barres d’adhésion sur iPhone et Apple Watch — ajustez la taille du code-barres avec la Digital Crown et soyez alerté avant l’expiration des soldes.',
+      it: 'Ogni carta fedeltà, buono regalo e codice a barre di abbonamento su iPhone e Apple Watch — ingrandisci il codice con la Corona digitale e ricevi un avviso prima che i saldi scadano.',
+      es: 'Cada tarjeta de fidelidad, vale regalo y código de socio en iPhone y Apple Watch: amplía el código de barras con la Corona digital y recibe un aviso antes de que caduquen los saldos.',
+      ru: 'Каждая карта лояльности, подарочный ваучер и штрихкод членства на iPhone и Apple Watch — масштабируйте штрихкод колёсиком Digital Crown и получайте уведомления до истечения остатков.',
+      el: 'Κάθε κάρτα πιστότητας, δωροκάρτα και barcode μέλους σε iPhone και Apple Watch — κλιμακώστε το barcode με τον Digital Crown και λάβετε ειδοποίηση πριν λήξουν τα υπόλοιπα.',
+      ja: 'ポイントカード、ギフト券、会員バーコードをすべて iPhone と Apple Watch で管理。デジタルクラウンでバーコードを拡大でき、残高の有効期限前に通知を受け取れます。',
+      zh: '所有会员卡、礼品券与会员条形码均可在 iPhone 和 Apple Watch 上使用——用数码表冠缩放条形码，并在余额过期前收到提醒。'
     },
     offer: {
       en: '3 free days · One purchase: iPhone, iPad & Watch',
       pl: '3 dni za darmo · Jeden zakup: iPhone, iPad i Watch',
-      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Watch'
+      de: '3 Gratistage · Ein Kauf: iPhone, iPad & Watch',
+      fr: '3 jours gratuits · Un seul achat : iPhone, iPad & Watch',
+      it: '3 giorni gratuiti · Un acquisto: iPhone, iPad e Watch',
+      es: '3 días gratis · Una compra: iPhone, iPad y Watch',
+      ru: '3 дня бесплатно · Одна покупка: iPhone, iPad и Watch',
+      el: '3 δωρεάν ημέρες · Μία αγορά: iPhone, iPad & Watch',
+      ja: '3日間無料 · 1 回の購入で iPhone、iPad、Watch',
+      zh: '3 天免费 · 一次购买：iPhone、iPad 与 Watch'
     }
   },
   {
@@ -319,22 +480,50 @@ export const APPS = [
     tagline: {
       en: 'Catches doctor appointments from SMS & mail straight into Calendar',
       pl: 'Wyłapuje wizyty lekarskie z SMS-ów i e-maili prosto do Kalendarza',
-      de: 'Erkennt Arzttermine aus SMS & E-Mails direkt für den Kalender'
+      de: 'Erkennt Arzttermine aus SMS & E-Mails direkt für den Kalender',
+      fr: 'Repère les rendez-vous médicaux dans les SMS et e-mails et les ajoute directement à l’agenda',
+      it: 'Porta direttamente in Calendario gli appuntamenti medici da SMS e posta',
+      es: 'Pasa las citas médicas de SMS y correo directamente al Calendario',
+      ru: 'Переносит записи к врачу из SMS и почты прямо в «Календарь»',
+      el: 'Μεταφέρει ραντεβού γιατρού από SMS & email κατευθείαν στο Ημερολόγιο',
+      ja: 'SMS とメールの通院予約を、そのままカレンダーへ',
+      zh: '自动将短信与邮件中的就诊预约直接加入日历'
     },
     job: {
       en: 'Save clinic SMS to Calendar',
       pl: 'Wizyty lekarskie z SMS do Kalendarza',
-      de: 'Arzt-SMS in den Kalender übernehmen'
+      de: 'Arzt-SMS in den Kalender übernehmen',
+      fr: 'Enregistrer les SMS de clinique dans l’agenda',
+      it: 'Salva gli SMS della clinica in Calendario',
+      es: 'Guarda los SMS de la clínica en el Calendario',
+      ru: 'Сохраняйте SMS клиники в «Календарь»',
+      el: 'Αποθήκευση SMS κλινικής στο Ημερολόγιο',
+      ja: 'クリニックの SMS をカレンダーに保存',
+      zh: '将诊所短信保存到日历'
     },
     summary: {
       en: 'Clinic texted you a date? Clinicday spots the doctor, clinic and hour on-device, asks “Save it?” and sets reminders days and hours ahead for the whole family.',
       pl: 'Przychodnia przysłała termin? Clinicday rozpoznaje datę, lekarza i adres na urządzeniu, pyta „Zapisać?” i ustawia przypomnienia dla całej rodziny.',
-      de: 'Praxis schickt einen Termin per SMS? Clinicday erkennt Datum, Arzt und Ort auf dem Gerät, fragt „Speichern?“ und erinnert rechtzeitig vorher.'
+      de: 'Praxis schickt einen Termin per SMS? Clinicday erkennt Datum, Arzt und Ort auf dem Gerät, fragt „Speichern?“ und erinnert rechtzeitig vorher.',
+      fr: 'La clinique vous a envoyé une date ? Clinicday repère le médecin, la clinique et l’heure sur l’appareil, demande « L’enregistrer ? » et programme des rappels plusieurs jours et heures à l’avance pour toute la famille.',
+      it: 'La clinica ti ha mandato una data via SMS? Clinicday riconosce sul dispositivo medico, clinica e ora, chiede «Salvarlo?» e imposta promemoria con giorni e ore di anticipo per tutta la famiglia.',
+      es: '¿La clínica te ha enviado una fecha por SMS? Clinicday detecta en el dispositivo al médico, la clínica y la hora, pregunta «¿Guardarla?» y configura recordatorios con días y horas de antelación para toda la familia.',
+      ru: 'Клиника прислала дату по SMS? Clinicday на устройстве находит врача, клинику и время, спрашивает «Сохранить?» и ставит напоминания за дни и часы для всей семьи.',
+      el: 'Σας έστειλε η κλινική ημερομηνία με SMS; Το Clinicday εντοπίζει γιατρό, κλινική και ώρα στη συσκευή, ρωτά «Να το αποθηκεύσω;» και ορίζει υπενθυμίσεις μέρες και ώρες νωρίτερα για όλη την οικογένεια.',
+      ja: 'クリニックから日時が届きましたか？ Clinicday が端末内で医師、クリニック、時間を見つけ、「保存しますか？」と確認し、家族全員に数日前・数時間前のリマインダーを設定します。',
+      zh: '诊所发短信告知日期了？Clinicday 在设备端识别医生、诊所与时间，询问“保存吗？”，并为全家设置提前数日、数小时的提醒。'
     },
     offer: {
       en: '3 free days · One purchase on iPhone & iPad',
       pl: '3 dni za darmo · Jeden zakup na iPhone i iPad',
-      de: '3 Gratistage · Ein Kauf auf iPhone & iPad'
+      de: '3 Gratistage · Ein Kauf auf iPhone & iPad',
+      fr: '3 jours gratuits · Un seul achat sur iPhone & iPad',
+      it: '3 giorni gratuiti · Un acquisto su iPhone e iPad',
+      es: '3 días gratis · Una compra en iPhone y iPad',
+      ru: '3 дня бесплатно · Одна покупка на iPhone и iPad',
+      el: '3 δωρεάν ημέρες · Μία αγορά σε iPhone & iPad',
+      ja: '3日間無料 · iPhone と iPad で 1 回の購入',
+      zh: '3 天免费 · iPhone 与 iPad 一次购买'
     }
   },
   {
@@ -355,22 +544,50 @@ export const APPS = [
     tagline: {
       en: 'Contract notice-period deadlines, early alarms & cancellation letters',
       pl: 'Ostatni dzień wypowiedzenia umowy, alarm z wyprzedzeniem i gotowe pismo',
-      de: 'Kündigungsfristen aus Verträgen, rechtzeitiger Alarm & Kündigungsbrief'
+      de: 'Kündigungsfristen aus Verträgen, rechtzeitiger Alarm & Kündigungsbrief',
+      fr: 'Délais de préavis des contrats, alertes anticipées & lettres de résiliation',
+      it: 'Scadenze dei preavvisi contrattuali, avvisi anticipati e lettere di disdetta',
+      es: 'Plazos de preaviso de contratos, alarmas anticipadas y cartas de cancelación',
+      ru: 'Сроки уведомлений по договорам, ранние напоминания и письма о расторжении',
+      el: 'Προθεσμίες ειδοποίησης συμβολαίων, έγκαιρες ειδοποιήσεις & επιστολές ακύρωσης',
+      ja: '契約の解約予告期限、早めのアラート、解約通知書',
+      zh: '合同通知期限、提前提醒与取消函'
     },
     job: {
       en: 'Cancel contracts before renewal',
       pl: 'Pilnuj terminów wypowiedzenia umów',
-      de: 'Kündigungsfristen rechtzeitig wahren'
+      de: 'Kündigungsfristen rechtzeitig wahren',
+      fr: 'Résiliez vos contrats avant renouvellement',
+      it: 'Disdici i contratti prima del rinnovo',
+      es: 'Cancela los contratos antes de la renovación',
+      ru: 'Расторгайте договоры до продления',
+      el: 'Ακυρώστε συμβόλαια πριν από την ανανέωση',
+      ja: '更新前に契約を解約',
+      zh: '续约前取消合同'
     },
     summary: {
       en: 'Reads gym, telecom or insurance contracts on your device, calculates the exact last day to give notice, rings days ahead and drafts the ready-to-send letter.',
       pl: 'Odczytuje umowy siłowni, operatora czy ubezpieczenia na urządzeniu, wylicza ostatni dzień na wypowiedzenie, dzwoni wcześniej i pisze gotowe pismo.',
-      de: 'Berechnet den letzten Kündigungstag aus Fitness-, Mobilfunk- oder Versicherungsverträgen, klingelt Tage vorher und erstellt das fertige Schreiben.'
+      de: 'Berechnet den letzten Kündigungstag aus Fitness-, Mobilfunk- oder Versicherungsverträgen, klingelt Tage vorher und erstellt das fertige Schreiben.',
+      fr: 'Lit sur votre appareil les contrats de salle de sport, de télécom ou d’assurance, calcule le dernier jour exact pour résilier, sonne plusieurs jours à l’avance et rédige la lettre prête à envoyer.',
+      it: 'Legge sul dispositivo i contratti di palestra, telefonia o assicurazione, calcola l\'esatto ultimo giorno per dare preavviso, suona giorni prima e prepara la lettera pronta da inviare.',
+      es: 'Lee en tu dispositivo los contratos de gimnasio, telefonía o seguros, calcula el último día exacto para avisar, avisa con días de antelación y redacta la carta lista para enviar.',
+      ru: 'Считывает на вашем устройстве договоры с фитнес-клубами, операторами связи или страховыми, вычисляет точный последний день для уведомления, предупреждает за несколько дней и готовит письмо, которое можно сразу отправить.',
+      el: 'Διαβάζει συμβόλαια γυμναστηρίου, τηλεπικοινωνιών ή ασφάλισης στη συσκευή σας, υπολογίζει την ακριβή τελευταία ημέρα ειδοποίησης, χτυπά μέρες νωρίτερα και συντάσσει την επιστολή, έτοιμη για αποστολή.',
+      ja: 'ジム、通信、保険の契約を端末内で読み取り、解約通知の正確な最終日を計算し、数日前に通知し、すぐに送れる手紙を下書きします。',
+      zh: '在设备端读取健身、电信或保险合同，计算准确的最后通知日期，提前数日提醒，并起草可直接发送的信函。'
     },
     offer: {
       en: '3 free days · One purchase on iPhone & iPad',
       pl: '3 dni za darmo · Jeden zakup na iPhone i iPad',
-      de: '3 Gratistage · Ein Kauf auf iPhone & iPad'
+      de: '3 Gratistage · Ein Kauf auf iPhone & iPad',
+      fr: '3 jours gratuits · Un seul achat sur iPhone & iPad',
+      it: '3 giorni gratuiti · Un acquisto su iPhone e iPad',
+      es: '3 días gratis · Una compra en iPhone y iPad',
+      ru: '3 дня бесплатно · Одна покупка на iPhone и iPad',
+      el: '3 δωρεάν ημέρες · Μία αγορά σε iPhone & iPad',
+      ja: '3日間無料 · iPhone と iPad で 1 回の購入',
+      zh: '3 天免费 · iPhone 与 iPad 一次购买'
     }
   }
 ];
@@ -805,4 +1022,12 @@ window.addEventListener('DOMContentLoaded', () => {
   initLangDropdown();
   initHeaderObserver();
   document.querySelectorAll('.apple-screen-slot video').forEach(v => v.addEventListener('timeupdate', () => { if (v.currentTime > 0.05 && !v.paused) v.classList.add('is-playing'); }));
+});
+
+document.addEventListener('click', (e) => {
+  const dev = e.target.closest('.real-iphone, .real-mac, .real-ipad-portrait, .real-watch, .real-duo, .real-duo-outer');
+  if (!dev || e.target.closest('a, button')) return;
+  const box = dev.closest('article, section');
+  const link = box && box.querySelector('a.tour-pill-btn');
+  if (link) location.href = link.href;
 });
