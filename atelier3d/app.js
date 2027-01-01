@@ -2,7 +2,7 @@
    ALPENLUME PRODUCTION 3D ATELIER CONTROLLER (10 LANGUAGES)
    ========================================================================== */
 
-import { AlpenlumeStage3D } from './stage3d.js?v=3d7';
+import { AlpenlumeStage3D } from './stage3d.js?v=3d10';
 
 const P = document.body.dataset.root || '';
 const PAGE_LANG = (document.documentElement.lang || 'en').slice(0, 2);
@@ -22,6 +22,9 @@ export const APPS = [
     phoneScreen: `${P}dc/shots/filmlume-23-auto.jpg`,
     macScreen: `${P}dc/media/studio/wipe.jpg`,
     ipadScreen: `${P}atelier3d/screens/photolume-ipad.jpg`,
+    ipadLandscape: true,
+    duoInnerScreen: `${P}atelier3d/screens/photolume-duo-inner.jpg`,
+    duoOuterScreen: `${P}atelier3d/screens/photolume-duo-outer.jpg`,
     heroPhoneVideo: `${P}dc/media/video/filmlume.mp4`,
     heroMacVideo: `${P}dc/media/video/filmlume-studio.mp4`,
     tagline: {
@@ -59,6 +62,9 @@ export const APPS = [
     phoneScreen: `${P}dc/shots/pagewright-01-editor.jpg`,
     macScreen: `${P}dc/media/pagewright-mac/screen-2.jpg`,
     ipadScreen: `${P}atelier3d/screens/pagewright-ipad.jpg`,
+    ipadLandscape: false,
+    duoInnerScreen: `${P}atelier3d/screens/pagewright-duo-inner.jpg`,
+    duoOuterScreen: `${P}atelier3d/screens/pagewright-duo-outer.jpg`,
     heroPhoneVideo: `${P}dc/media/video/pagewright.mp4`,
     heroMacVideo: `${P}dc/media/video/pagewright-mac.mp4`,
     tagline: {
@@ -95,6 +101,9 @@ export const APPS = [
     url: 'https://apps.apple.com/app/id6837786529',
     phoneScreen: `${P}dc/shots/chordstand-01-song.jpg`,
     macScreen: `${P}dc/media/chordstand-mac/win-1-song.jpg`,
+    ipadScreen: `${P}atelier3d/screens/chordstand-ipad.jpg`,
+    ipadLandscape: false,
+    duoOuterScreen: `${P}atelier3d/screens/chordstand-duo-outer.jpg`,
     heroPhoneVideo: `${P}dc/media/video/chordstand.mp4`,
     tagline: {
       en: 'Chord charts, instant key transpose & live stage setlists',
@@ -130,6 +139,9 @@ export const APPS = [
     url: 'https://apps.apple.com/app/id6832184528',
     phoneScreen: `${P}dc/shots/vowtable-03-overview.jpg`,
     macScreen: `${P}dc/media/vowtable-mac/win-3-overview.jpg`,
+    ipadScreen: `${P}atelier3d/screens/vowtable-ipad.jpg`,
+    ipadLandscape: false,
+    duoInnerScreen: `${P}dc/media/vowtable-mac/win-3-overview.jpg`,
     heroPhoneVideo: `${P}dc/media/video/vowtable.mp4`,
     heroMacVideo: `${P}dc/media/video/vowtable-mac.mp4`,
     tagline: {
@@ -167,6 +179,7 @@ export const APPS = [
     url: 'https://apps.apple.com/app/id6849853585',
     phoneScreen: `${P}atelier3d/screens/wavedj-iphone.jpg`,
     ipadScreen: `${P}atelier3d/screens/wavedj-ipad.jpg`,
+    ipadLandscape: false,
     macScreen: `${P}atelier3d/screens/wavedj-mac.jpg`,
     tagline: {
       en: 'Beat-matched Flow player & 4-deck DJ Pro console for music you own',
@@ -202,6 +215,7 @@ export const APPS = [
     url: 'https://apps.apple.com/app/id6834418811',
     phoneScreen: `${P}atelier3d/screens/clmp-iphone.jpg`,
     ipadScreen: `${P}atelier3d/screens/clmp-ipad.jpg`,
+    ipadLandscape: false,
     tagline: {
       en: 'Golden hour, Milky Way AR sky & film zone light meter',
       pl: 'Planer złotej godziny, Droga Mleczna AR i światłomierz strefowy',
@@ -236,6 +250,8 @@ export const APPS = [
     url: 'https://apps.apple.com/app/id6813864301',
     phoneScreen: `${P}dc/shots/talkquote-02-quotations.jpg`,
     ipadScreen: `${P}atelier3d/screens/talkquote-ipad.jpg`,
+    ipadLandscape: false,
+    duoOuterScreen: `${P}atelier3d/screens/talkquote-duo.jpg`,
     heroPhoneVideo: `${P}dc/media/video/talkquote.mp4`,
     tagline: {
       en: 'Speak the job on site, send a finished PDF quotation & invoice',
@@ -271,6 +287,8 @@ export const APPS = [
     url: 'https://apps.apple.com/app/id6815111987',
     phoneScreen: `${P}dc/shots/voucherlume-02-wallet.jpg`,
     ipadScreen: `${P}atelier3d/screens/voucherlume-ipad.jpg`,
+    ipadLandscape: false,
+    duoOuterScreen: `${P}atelier3d/screens/voucherlume-duo-outer.jpg`,
     watchScreen: `${P}img/voucherlume-watch.jpg`,
     heroPhoneVideo: `${P}dc/media/video/voucherlume.mp4`,
     tagline: {
@@ -306,6 +324,8 @@ export const APPS = [
     devices: ['iPhone', 'iPad', 'Apple Watch'],
     url: 'https://apps.apple.com/app/id6849669245',
     phoneScreen: `${P}dc/shots/clinicday-01-found.jpg`,
+    ipadScreen: `${P}atelier3d/screens/clinicday-ipad.jpg`,
+    ipadLandscape: false,
     watchScreen: `${P}atelier3d/screens/clinicday-watch.jpg`,
     tagline: {
       en: 'Catches doctor appointments from SMS & mail straight into Calendar',
@@ -341,6 +361,8 @@ export const APPS = [
     url: 'https://apps.apple.com/app/id6830159161',
     phoneScreen: `${P}atelier3d/screens/noticeday-iphone.jpg`,
     ipadScreen: `${P}atelier3d/screens/noticeday-ipad.jpg`,
+    ipadLandscape: false,
+    duoOuterScreen: `${P}atelier3d/screens/noticeday-duo.jpg`,
     tagline: {
       en: 'Contract notice-period deadlines, early alarms & cancellation letters',
       pl: 'Ostatni dzień wypowiedzenia umowy, alarm z wyprzedzeniem i gotowe pismo',
@@ -418,6 +440,27 @@ function renderIntentStrip() {
   });
 }
 
+
+function syncCameraTabsForApp(app) {
+  const studioBtn = document.querySelector('[data-cam="studio"]');
+  const duoBtn = document.querySelector('[data-cam="duo"]');
+  const watchBtn = document.querySelector('[data-cam="watch"]');
+
+  if (studioBtn) {
+    studioBtn.textContent = app.hasMac ? 'Mac + iPhone' : (app.watchScreen ? 'iPad + iPhone + Watch' : 'iPad + iPhone');
+  }
+  const hasDuo = app.devices.includes('iPhone Duo');
+  if (duoBtn) duoBtn.hidden = !hasDuo;
+  if (watchBtn) watchBtn.hidden = !app.watchScreen;
+
+  const activeBtn = document.querySelector('.cam-btn.active');
+  if (activeBtn && activeBtn.hidden) {
+    document.querySelectorAll('.cam-btn').forEach((b) => b.classList.remove('active'));
+    studioBtn?.classList.add('active');
+    stage3d?.setCameraPreset('studio');
+  }
+}
+
 function selectHeroApp(appId) {
   const found = APPS.find((a) => a.id === appId);
   if (!found) return;
@@ -427,6 +470,7 @@ function selectHeroApp(appId) {
   document.querySelectorAll('.dock-item').forEach((b) => {
     b.classList.toggle('active', b.dataset.appId === appId);
   });
+  syncCameraTabsForApp(found);
   renderSpotlight();
   stage3d?.setAppConfig(found);
 }
@@ -456,7 +500,7 @@ function initHardwareTilt3D() {
       const ny = (e.clientY - r.top) / r.height;
       const rx = (0.5 - ny) * 8.5;
       const ry = (nx - 0.5) * 10.5;
-      el.style.transform = `translate3d(${((nx - 0.5) * 6).toFixed(1)}px, ${((ny - 0.5) * 4).toFixed(1)}px, 0)`;
+      el.style.transform = `translate3d(${((nx - 0.5) * 2.2).toFixed(1)}px, ${((ny - 0.5) * 1.6).toFixed(1)}px, 0)`;
       el.style.setProperty('--gx', `${(nx * 100).toFixed(1)}%`);
       el.style.setProperty('--gy', `${(ny * 100).toFixed(1)}%`);
     });
@@ -765,6 +809,7 @@ function initHeaderObserver() {
 
 window.addEventListener('DOMContentLoaded', () => {
   initHero3D();
+  syncCameraTabsForApp(activeApp);
   renderSpotlight();
   renderIntentStrip();
   initHardwareTilt3D();
