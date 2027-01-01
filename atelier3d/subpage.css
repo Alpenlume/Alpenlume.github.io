@@ -264,6 +264,10 @@ nav .logo img {
   content: "" !important;
   position: absolute !important;
   inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
   background: url("bezels/laptop.png") center / 100% 100% no-repeat !important;
   pointer-events: none !important;
   z-index: 4 !important;
@@ -392,4 +396,17 @@ html .macwin {
 }
 .dv {
   container-type: normal !important;
+}
+
+/* Closed answers stay fully hidden; the space below appears only when open */
+.q .a .in { padding-bottom: 0 !important; }
+.q.on .a .in { padding-bottom: 22px !important; }
+
+/* A lone last Mac picture sits centred instead of leaving half a row empty */
+@media (min-width: 901px) {
+  .macgal > .mf:last-child:nth-child(even) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 9px);
+  }
 }
