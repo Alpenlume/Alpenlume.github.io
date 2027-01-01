@@ -2030,6 +2030,44 @@ body.stage-dark-hero .floor-horizon-line {
 .apple-screen-slot video.is-playing { opacity: 1; }
 
 
+/* High-Visibility "Full Tour →" Pill Button across Hero & All 10 App Cards */
+.tour-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: #eef3fb;
+  border: 1.5px solid #080c14;
+  color: #080c14 !important;
+  font-size: 13.5px;
+  font-weight: 680;
+  letter-spacing: -0.01em;
+  text-decoration: none !important;
+  box-shadow: 0 4px 12px rgba(8, 12, 20, 0.08);
+  transition: transform 160ms var(--ease-out-expo), background 160ms ease, color 160ms ease, box-shadow 160ms ease;
+}
+.tour-pill-btn:hover {
+  background: #080c14;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px -6px rgba(8, 12, 20, 0.28);
+}
+.wavedj-chamber .tour-pill-btn,
+body.stage-dark-hero .hero-spotlight .tour-pill-btn {
+  background: rgba(255, 207, 92, 0.16);
+  border-color: #ffcf5c;
+  color: #fff1c1 !important;
+}
+.wavedj-chamber .tour-pill-btn:hover,
+body.stage-dark-hero .hero-spotlight .tour-pill-btn:hover {
+  background: #ffcf5c;
+  color: #050508 !important;
+}
+
+
 /* ── 10-Language Optical Dropdown & Subpage Tour Links ─────────────────── */
 .lang-dropdown {
   position: relative;

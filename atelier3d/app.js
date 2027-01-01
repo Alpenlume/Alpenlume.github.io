@@ -2,7 +2,7 @@
    ALPENLUME PRODUCTION 3D ATELIER CONTROLLER (10 LANGUAGES)
    ========================================================================== */
 
-import { AlpenlumeStage3D } from './stage3d.js?v=3d5';
+import { AlpenlumeStage3D } from './stage3d.js?v=3d7';
 
 const P = document.body.dataset.root || '';
 const PAGE_LANG = (document.documentElement.lang || 'en').slice(0, 2);
@@ -10,6 +10,7 @@ const PAGE_LANG = (document.documentElement.lang || 'en').slice(0, 2);
 export const APPS = [
   {
     id: 'photolume',
+    tourPage: 'filmlume.html',
     section: '#universal-studio',
     name: 'Photolume Studio',
     icon: `${P}img/icons/filmlume-128.png`,
@@ -46,6 +47,7 @@ export const APPS = [
   },
   {
     id: 'pagewright',
+    tourPage: 'pagewright.html',
     section: '#pagewright-studio',
     name: 'Pagewright',
     icon: `${P}img/icons/pagewright-128.png`,
@@ -82,6 +84,7 @@ export const APPS = [
   },
   {
     id: 'chordstand',
+    tourPage: 'chordstand.html',
     section: '#chordstand-studio',
     name: 'Chordstand',
     icon: `${P}img/icons/chordstand-128.png`,
@@ -116,6 +119,7 @@ export const APPS = [
   },
   {
     id: 'vowtable',
+    tourPage: 'vowtable.html',
     section: '#vowtable-studio',
     name: 'Wedding Table Studio',
     icon: `${P}img/icons/vowtable-128.png`,
@@ -151,6 +155,7 @@ export const APPS = [
   },
   {
     id: 'wavedj',
+    tourPage: 'wavedj.html',
     section: '#wavedj-chamber',
     name: 'WaveDJ',
     icon: `${P}atelier3d/icons/wavedj.png`,
@@ -186,6 +191,7 @@ export const APPS = [
   },
   {
     id: 'clmp',
+    tourPage: 'camera-light-meter-pro.html',
     section: '#field-instruments',
     name: 'Camera Light Meter Pro',
     icon: `${P}atelier3d/icons/clmp.png`,
@@ -219,6 +225,7 @@ export const APPS = [
   },
   {
     id: 'talkquote',
+    tourPage: 'talkquote.html',
     section: '#talkquote-card',
     name: 'Talkquote',
     icon: `${P}img/icons/talkquote-128.png`,
@@ -253,6 +260,7 @@ export const APPS = [
   },
   {
     id: 'voucherlume',
+    tourPage: 'voucherlume.html',
     section: '#voucherlume-card',
     name: 'Voucherlume',
     icon: `${P}img/icons/voucherlume-128.png`,
@@ -288,6 +296,7 @@ export const APPS = [
   },
   {
     id: 'clinicday',
+    tourPage: 'clinicday.html',
     section: '#clinicday-card',
     name: 'Clinicday',
     icon: `${P}img/icons/clinicday-128.png`,
@@ -321,6 +330,7 @@ export const APPS = [
   },
   {
     id: 'noticeday',
+    tourPage: 'noticeday.html',
     section: '#noticeday-card',
     name: 'Noticeday',
     icon: `${P}atelier3d/icons/noticeday.png`,
@@ -429,6 +439,8 @@ function renderSpotlight() {
   document.getElementById('sp-summary').textContent = tr(activeApp.summary);
   document.getElementById('sp-cta').href = activeApp.url;
   document.getElementById('sp-qr-btn').dataset.qrOpen = activeApp.id;
+  const spTour = document.getElementById('sp-tour-btn');
+  if (spTour && activeApp.tourPage) spTour.href = activeApp.tourPage;
 
   const pills = document.getElementById('sp-devices');
   pills.innerHTML = activeApp.devices.map((d) => `<span class="device-pill">${d}</span>`).join('') +
