@@ -18,7 +18,7 @@ export class AlpenlumeStage3D {
     this.ptrCurrent = { x: 0, y: 0 };
 
     this._buildDOM();
-    this._initWebGLBackdrop();
+    
     this._bindEvents();
 
     this._raf = this._raf.bind(this);
@@ -32,7 +32,7 @@ export class AlpenlumeStage3D {
     const bezelBase = `${P}atelier3d/bezels`;
 
     this.root.innerHTML = `
-      <canvas class="studio-gl-backdrop" aria-hidden="true"></canvas>
+      
 
       <div class="spatial-stage" data-view="studio">
         <!-- Studio Floor Pedestal Horizon & Soft Contact Shadow -->
@@ -290,20 +290,6 @@ export class AlpenlumeStage3D {
     this.spatialEl.style.setProperty('--gx', `${(32 + px * 18).toFixed(1)}%`);
     this.spatialEl.style.setProperty('--gy', `${(22 + py * 14).toFixed(1)}%`);
 
-    if (this.gl) {
-      const gl = this.gl;
-      const w = Math.max(160, Math.floor(this.glCanvas.clientWidth * 0.5));
-      const h = Math.max(160, Math.floor(this.glCanvas.clientHeight * 0.5));
-      if (this.glCanvas.width !== w || this.glCanvas.height !== h) {
-        this.glCanvas.width = w;
-        this.glCanvas.height = h;
-        gl.viewport(0, 0, w, h);
-      }
-      gl.uniform1f(this.uTime, (performance.now() - this.startT) * 0.001);
-      gl.uniform2f(this.uPtr, px, py);
-      gl.uniform3fv(this.uAccent, this.accentRGB);
-      gl.uniform1f(this.uDark, this.darkVal);
-      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-    }
+    
   }
 }
