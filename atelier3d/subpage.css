@@ -412,6 +412,6 @@ html .macwin {
 }
 
 /* Mac section: heading centred over the gallery, buttons on one line */
-.macsec .hd { margin-left: auto !important; margin-right: auto !important; text-align: center !important; }
+.macsec .hd { display: block !important; margin-left: auto !important; margin-right: auto !important; text-align: center !important; }
 .macbtn { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
 .macbtn .gbtn { margin: 0 !important; }
