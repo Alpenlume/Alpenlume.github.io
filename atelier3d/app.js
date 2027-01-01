@@ -2,7 +2,7 @@
    ALPENLUME PRODUCTION 3D ATELIER CONTROLLER (10 LANGUAGES)
    ========================================================================== */
 
-import { AlpenlumeStage3D } from './stage3d.js?v=3d10';
+import { AlpenlumeStage3D } from './stage3d.js?v=3d11';
 
 const P = document.body.dataset.root || '';
 const PAGE_LANG = (document.documentElement.lang || 'en').slice(0, 2);
