@@ -1,20 +1,23 @@
 # Alpenlume
 
-> Small iPhone, iPad and Mac apps that each do one thing, with no account, no ads, no tracking and no server: everything stays on the device.
+> Independent Apple apps engineered in Switzerland for iPhone, iPad, iPhone Duo, Apple Watch and Mac. Every app runs on your device with zero accounts, zero ads, zero tracking and zero Alpenlume servers. Free download with 3 full days automatically, then a single one-time purchase (no subscriptions).
 
 ## Apps on sale
 
-- [Talkquote](https://alpenlume.github.io/talkquote.html): Quotations by voice
-- [Voucherlume](https://alpenlume.github.io/voucherlume.html): Every card, one wallet
-- [Photolume Studio](https://alpenlume.github.io/filmlume.html): Pro photo editor for iPhone and iPad
-- [Pagewright](https://alpenlume.github.io/pagewright.html): Docs, PDF, scan
-- [Wedding Table Studio](https://alpenlume.github.io/vowtable.html): Wedding seating on the real room
-- [Chordstand](https://alpenlume.github.io/chordstand.html): Chord charts and setlists for the stage
-- [Chordstand for Mac](https://alpenlume.github.io/chordstand-mac.html): Chord charts and setlists on the Mac
-- [Clinicday](https://alpenlume.github.io/clinicday.html): Doctor appointments from texts to calendar
-- [Photolume Mac Studio](https://alpenlume.github.io/filmlume-studio.html): the Mac app of the same purchase
-- [Pagewright for Mac](https://alpenlume.github.io/pagewright-mac.html): Docs and PDF editor for the Mac
-- [Wedding Table Studio for Mac](https://alpenlume.github.io/vowtable-mac.html): Wedding seating on the Mac
+- [Photolume Studio](https://alpenlume.github.io/filmlume.html): Pro photo editor & 35mm / 120 film negative lab for iPhone, iPad, iPhone Duo and Mac (one purchase unlocks all)
+- [Photolume Mac Studio](https://alpenlume.github.io/filmlume-studio.html): Native macOS photo & film negative studio unlocked with Photolume Studio
+- [Pagewright](https://alpenlume.github.io/pagewright.html): Paged .docx documents, PDF markup, permanent burned-in redaction & scanner for iPhone, iPad, iPhone Duo and Mac (one purchase unlocks all)
+- [Pagewright for Mac](https://alpenlume.github.io/pagewright-mac.html): Native macOS .docx and PDF editor unlocked with Pagewright
+- [Chordstand](https://alpenlume.github.io/chordstand.html): Chord charts, instant key transposition & live stage setlists for iPhone, iPad, iPhone Duo and Mac (one purchase unlocks all)
+- [Chordstand for Mac](https://alpenlume.github.io/chordstand-mac.html): Native macOS stage chord chart & ChordPro studio unlocked with Chordstand
+- [Wedding Table Studio](https://alpenlume.github.io/vowtable.html): Scale venue floor plans, LiDAR scan & one-tap guest seating for iPhone, iPad, iPhone Duo and Mac (one purchase unlocks all)
+- [Wedding Table Studio for Mac](https://alpenlume.github.io/vowtable-mac.html): Native macOS seating studio & entrance seat-finder unlocked with Wedding Table Studio
+- [WaveDJ](https://alpenlume.github.io/wavedj.html): Beat-matched Flow music player & 4-deck DJ Pro console for music files you own on iPhone, iPad and Mac
+- [Camera Light Meter Pro](https://alpenlume.github.io/camera-light-meter-pro.html): Golden hour, Milky Way AR sky & film zone light meter for iPhone and iPad
+- [Talkquote](https://alpenlume.github.io/talkquote.html): Voice-to-PDF quotations & invoices on site for iPhone, iPad and iPhone Duo
+- [Voucherlume](https://alpenlume.github.io/voucherlume.html): Loyalty cards, gift balances & scannable Apple Watch barcodes
+- [Clinicday](https://alpenlume.github.io/clinicday.html): Catches doctor appointments from SMS & mail straight into Calendar for iPhone, iPad and Apple Watch
+- [Noticeday](https://alpenlume.github.io/noticeday.html): Contract notice-period deadlines, early alarms & cancellation letters for iPhone, iPad and iPhone Duo
 
 Support: alpenlume@gmail.com
-Prices are shown in the App Store, in the buyer's currency.
+Prices are shown in the App Store in the buyer's currency.
