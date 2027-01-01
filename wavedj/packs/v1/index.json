@@ -1,0 +1,60 @@
+{
+  "packs": [
+    {
+      "id": "club-foundations",
+      "name": "Club Foundations",
+      "description": "Eight original, synthesized drum and transition sounds. Made for WaveDJ.",
+      "license": "Use these sounds in your own mixes and productions, including commercial releases.",
+      "samples": [
+        {
+          "id": "kick",
+          "name": "Club Kick",
+          "detail": "Tight low-end punch \u00b7 one-shot",
+          "file": "kick.wav"
+        },
+        {
+          "id": "clap",
+          "name": "Wide Clap",
+          "detail": "Layered handclap \u00b7 one-shot",
+          "file": "clap.wav"
+        },
+        {
+          "id": "closed-hat",
+          "name": "Closed Hat",
+          "detail": "Bright, short tick \u00b7 one-shot",
+          "file": "closed-hat.wav"
+        },
+        {
+          "id": "open-hat",
+          "name": "Open Hat",
+          "detail": "Airy sustain \u00b7 one-shot",
+          "file": "open-hat.wav"
+        },
+        {
+          "id": "snare",
+          "name": "Live Snare",
+          "detail": "Noise and tuned body \u00b7 one-shot",
+          "file": "snare.wav"
+        },
+        {
+          "id": "tom",
+          "name": "Low Tom",
+          "detail": "Falling tuned drum \u00b7 one-shot",
+          "file": "tom.wav"
+        },
+        {
+          "id": "riser",
+          "name": "Noise Riser",
+          "detail": "Two-and-a-half-second build \u00b7 one-shot",
+          "file": "riser.wav"
+        },
+        {
+          "id": "impact",
+          "name": "Sub Impact",
+          "detail": "Low hit with a crisp edge \u00b7 one-shot",
+          "file": "impact.wav"
+        }
+      ]
+    }
+  ]
+}
