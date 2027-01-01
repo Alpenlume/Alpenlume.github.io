@@ -2292,6 +2292,63 @@ body.stage-dark-hero .hero-spotlight .tour-pill-btn:hover {
 }
 
 
+/* Dock: all ten apps visible at once, icon above name */
+.hero-dock {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 4px;
+  width: 100%;
+  overflow: visible;
+}
+.dock-item {
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 6px;
+  min-width: 0;
+  padding: 8px 4px 7px;
+}
+.dock-item-label {
+  display: block;
+  font-size: 11.5px;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+.hero-stage { padding-bottom: 150px; }
+
+/* Stage: a device never slides under the view tabs, whatever the window height */
+.spatial-stage { container-type: size; }
+.apple-screen-slot img { transition: opacity 180ms ease; }
+.spatial-stage .hw-iphone { max-width: calc((89cqh - 66px) * 0.49); }
+.spatial-stage .hw-ipad-portrait { max-width: calc((89cqh - 66px) * 0.7666); }
+.spatial-stage .hw-duo-outer { max-width: calc((89cqh - 66px) * 0.7174); }
+.spatial-stage[data-layout="phone"] .hw-iphone,
+.spatial-stage[data-layout="ipadp-solo"] .hw-ipad-portrait,
+.spatial-stage[data-layout="duo-outer-solo"] .hw-duo-outer {
+  left: auto;
+  right: calc(50% - var(--solo) / 2);
+  bottom: 4%;
+  width: var(--solo);
+  max-width: none;
+}
+.spatial-stage[data-layout="phone"] .hw-iphone { --solo: min(46cqw, calc((96cqh - 66px) * 0.49)); }
+.spatial-stage[data-layout="ipadp-solo"] .hw-ipad-portrait { --solo: min(70cqw, calc((96cqh - 66px) * 0.7666)); }
+.spatial-stage[data-layout="duo-outer-solo"] .hw-duo-outer { --solo: min(60cqw, calc((96cqh - 66px) * 0.7174)); }
+
+@media (max-width: 1060px) {
+  .hero-stage { padding-bottom: 46px; }
+  .hero-dock-wrap { width: min(760px, calc(100vw - 24px)); }
+}
+@media (max-width: 760px) {
+  .hero-dock { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .dock-item-label { font-size: 10px; }
+  .stage-controls { left: 10px; right: 10px; justify-content: center; }
+  .cam-btn { padding: 6px 9px; font-size: 11px; white-space: nowrap; }
+}
+.spatial-stage[data-layout="ipad-solo"] .hw-ipad { bottom: 6%; }
+
+
 /* ── 10-Language Optical Dropdown & Subpage Tour Links ─────────────────── */
 .lang-dropdown {
   position: relative;

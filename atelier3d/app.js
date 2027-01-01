@@ -2,7 +2,7 @@
    ALPENLUME PRODUCTION 3D ATELIER CONTROLLER (10 LANGUAGES)
    ========================================================================== */
 
-import { AlpenlumeStage3D } from './stage3d.js?v=3d11';
+import { AlpenlumeStage3D } from './stage3d.js?v=3d13';
 
 const P = document.body.dataset.root || '';
 const PAGE_LANG = (document.documentElement.lang || 'en').slice(0, 2);
@@ -19,14 +19,12 @@ export const APPS = [
     hasMac: true,
     devices: ['iPhone', 'iPad', 'iPhone Duo', 'Mac'],
     url: 'https://apps.apple.com/app/id6817009464',
-    phoneScreen: `${P}dc/shots/filmlume-23-auto.jpg`,
-    macScreen: `${P}dc/media/studio/wipe.jpg`,
+    phoneScreen: `${P}atelier3d/screens/photolume-iphone.jpg`,
+    macScreen: `${P}dc/media/studio/crop.jpg`,
     ipadScreen: `${P}atelier3d/screens/photolume-ipad.jpg`,
     ipadLandscape: true,
     duoInnerScreen: `${P}atelier3d/screens/photolume-duo-inner.jpg`,
     duoOuterScreen: `${P}atelier3d/screens/photolume-duo-outer.jpg`,
-    heroPhoneVideo: `${P}dc/media/video/filmlume.mp4`,
-    heroMacVideo: `${P}dc/media/video/filmlume-studio.mp4`,
     tagline: {
       en: 'Pro photo editor & 35mm / 120 film negative lab',
       pl: 'Profesjonalny edytor zdjęć i laboratorium negatywów 35mm / 120',
@@ -60,13 +58,11 @@ export const APPS = [
     devices: ['iPhone', 'iPad', 'iPhone Duo', 'Mac'],
     url: 'https://apps.apple.com/app/id6818439179',
     phoneScreen: `${P}dc/shots/pagewright-01-editor.jpg`,
-    macScreen: `${P}dc/media/pagewright-mac/screen-2.jpg`,
+    macScreen: `${P}atelier3d/screens/pagewright-mac-write.jpg`,
     ipadScreen: `${P}atelier3d/screens/pagewright-ipad.jpg`,
     ipadLandscape: false,
     duoInnerScreen: `${P}atelier3d/screens/pagewright-duo-inner.jpg`,
     duoOuterScreen: `${P}atelier3d/screens/pagewright-duo-outer.jpg`,
-    heroPhoneVideo: `${P}dc/media/video/pagewright.mp4`,
-    heroMacVideo: `${P}dc/media/video/pagewright-mac.mp4`,
     tagline: {
       en: 'Documents (.docx), PDF studio, permanent redaction & scanner',
       pl: 'Dokumenty (.docx), edycja i trwała anonimizacja PDF oraz skaner',
@@ -104,7 +100,6 @@ export const APPS = [
     ipadScreen: `${P}atelier3d/screens/chordstand-ipad.jpg`,
     ipadLandscape: false,
     duoOuterScreen: `${P}atelier3d/screens/chordstand-duo-outer.jpg`,
-    heroPhoneVideo: `${P}dc/media/video/chordstand.mp4`,
     tagline: {
       en: 'Chord charts, instant key transpose & live stage setlists',
       pl: 'Śpiewnik akordów, transpozycja jednym dotknięciem i setlisty na scenę',
@@ -137,13 +132,10 @@ export const APPS = [
     hasMac: true,
     devices: ['iPhone', 'iPad', 'iPhone Duo', 'Mac'],
     url: 'https://apps.apple.com/app/id6832184528',
-    phoneScreen: `${P}dc/shots/vowtable-03-overview.jpg`,
-    macScreen: `${P}dc/media/vowtable-mac/win-3-overview.jpg`,
-    ipadScreen: `${P}atelier3d/screens/vowtable-ipad.jpg`,
+    phoneScreen: `${P}dc/shots/vowtable-01-room.jpg`,
+    macScreen: `${P}dc/media/vowtable-mac/win-1-room.jpg`,
+    ipadScreen: `${P}atelier3d/screens/vowtable-ipad-room.jpg`,
     ipadLandscape: false,
-    duoInnerScreen: `${P}dc/media/vowtable-mac/win-3-overview.jpg`,
-    heroPhoneVideo: `${P}dc/media/video/vowtable.mp4`,
-    heroMacVideo: `${P}dc/media/video/vowtable-mac.mp4`,
     tagline: {
       en: 'Scale venue floor plans, LiDAR scan & one-tap guest seating',
       pl: 'Sala weselna w skali, skan LiDAR i automatyczne sadzanie gości',
@@ -177,7 +169,7 @@ export const APPS = [
     hasMac: true,
     devices: ['iPhone', 'iPad', 'Mac'],
     url: 'https://apps.apple.com/app/id6849853585',
-    phoneScreen: `${P}atelier3d/screens/wavedj-iphone.jpg`,
+    phoneScreen: `${P}atelier3d/screens/wavedj-iphone-3.jpg`,
     ipadScreen: `${P}atelier3d/screens/wavedj-ipad.jpg`,
     ipadLandscape: false,
     macScreen: `${P}atelier3d/screens/wavedj-mac.jpg`,
@@ -251,8 +243,6 @@ export const APPS = [
     phoneScreen: `${P}dc/shots/talkquote-02-quotations.jpg`,
     ipadScreen: `${P}atelier3d/screens/talkquote-ipad.jpg`,
     ipadLandscape: false,
-    duoOuterScreen: `${P}atelier3d/screens/talkquote-duo.jpg`,
-    heroPhoneVideo: `${P}dc/media/video/talkquote.mp4`,
     tagline: {
       en: 'Speak the job on site, send a finished PDF quotation & invoice',
       pl: 'Podyktuj zlecenie u klienta i wyślij gotową wycenę oraz fakturę PDF',
@@ -289,8 +279,7 @@ export const APPS = [
     ipadScreen: `${P}atelier3d/screens/voucherlume-ipad.jpg`,
     ipadLandscape: false,
     duoOuterScreen: `${P}atelier3d/screens/voucherlume-duo-outer.jpg`,
-    watchScreen: `${P}img/voucherlume-watch.jpg`,
-    heroPhoneVideo: `${P}dc/media/video/voucherlume.mp4`,
+    watchScreen: `${P}atelier3d/screens/voucherlume-watch.jpg`,
     tagline: {
       en: 'Loyalty cards, gift balances & scannable Watch barcodes',
       pl: 'Karty lojalnościowe, bony podarunkowe i kody kreskowe na Apple Watch',
@@ -323,7 +312,7 @@ export const APPS = [
     hasMac: false,
     devices: ['iPhone', 'iPad', 'Apple Watch'],
     url: 'https://apps.apple.com/app/id6849669245',
-    phoneScreen: `${P}dc/shots/clinicday-01-found.jpg`,
+    phoneScreen: `${P}atelier3d/screens/clinicday-iphone.jpg`,
     ipadScreen: `${P}atelier3d/screens/clinicday-ipad.jpg`,
     ipadLandscape: false,
     watchScreen: `${P}atelier3d/screens/clinicday-watch.jpg`,
@@ -385,6 +374,8 @@ export const APPS = [
     }
   }
 ];
+
+const TOUR_FALLBACK = {"ru": ["clinicday.html"], "el": ["chordstand.html", "clinicday.html"], "ja": ["clinicday.html"], "zh": ["clinicday.html"]};
 
 const tr = (obj) => obj[PAGE_LANG] || obj.en;
 
@@ -449,7 +440,7 @@ function syncCameraTabsForApp(app) {
   if (studioBtn) {
     studioBtn.textContent = app.hasMac ? 'Mac + iPhone' : (app.watchScreen ? 'iPad + iPhone + Watch' : 'iPad + iPhone');
   }
-  const hasDuo = app.devices.includes('iPhone Duo');
+  const hasDuo = Boolean(app.duoInnerScreen || app.duoOuterScreen);
   if (duoBtn) duoBtn.hidden = !hasDuo;
   if (watchBtn) watchBtn.hidden = !app.watchScreen;
 
@@ -484,7 +475,7 @@ function renderSpotlight() {
   document.getElementById('sp-cta').href = activeApp.url;
   document.getElementById('sp-qr-btn').dataset.qrOpen = activeApp.id;
   const spTour = document.getElementById('sp-tour-btn');
-  if (spTour && activeApp.tourPage) spTour.href = activeApp.tourPage;
+  if (spTour && activeApp.tourPage) spTour.href = (TOUR_FALLBACK[PAGE_LANG] || []).includes(activeApp.tourPage) ? `../${activeApp.tourPage}` : activeApp.tourPage;
 
   const pills = document.getElementById('sp-devices');
   pills.innerHTML = activeApp.devices.map((d) => `<span class="device-pill">${d}</span>`).join('') +
@@ -521,9 +512,9 @@ function initPagewrightModes() {
       btn.classList.add('active');
       if (btn.dataset.pwMode === 'redact') {
         macImg.src = `${P}atelier3d/screens/pagewright-mac.jpg`;
-        phoneImg.src = `${P}dc/shots/pagewright-03-signature.jpg`;
+        phoneImg.src = `${P}atelier3d/screens/pagewright-iphone-redact.jpg`;
       } else {
-        macImg.src = `${P}dc/media/pagewright-mac/screen-2.jpg`;
+        macImg.src = `${P}atelier3d/screens/pagewright-mac-write.jpg`;
         phoneImg.src = `${P}dc/shots/pagewright-01-editor.jpg`;
       }
     });
@@ -615,7 +606,7 @@ function initWaveDJ() {
         telemetry.textContent = '4 DECKS SYNCED · 124.0 BPM · CAMELOT 8A → 9A';
       } else {
         macImg.src = `${P}atelier3d/screens/wavedj-mac-2.jpg`;
-        phoneImg.src = `${P}atelier3d/screens/wavedj-iphone.jpg`;
+        phoneImg.src = `${P}atelier3d/screens/wavedj-iphone-set.jpg`;
         telemetry.textContent = 'TIMED FLOW SET · FINISHES AT 21:00:00 · ENERGY ARC: PEAK';
       }
     });
@@ -660,24 +651,14 @@ function initWaveDJ() {
   requestAnimationFrame(draw);
 }
 
-function initSolarMeter() {
-  const slider = document.getElementById('solar-slider');
-  const label = document.getElementById('solar-moment');
-  const exp = document.getElementById('solar-exp');
+function initClmpModes() {
   const img = document.getElementById('clmp-phone-img');
-  if (!slider) return;
-  const states = [
-    { t: '05:42 · Morning Blue Hour (−4°)', ev: 'EV 5.3 · ISO 400 · f/2.8 · 1/20 s', scr: `${P}atelier3d/screens/clmp-iphone.jpg` },
-    { t: '06:24 · Sunrise Azimuth 108° (+2°)', ev: 'EV 9.6 · ISO 400 · f/4.0 · 1/200 s', scr: `${P}atelier3d/screens/clmp-iphone-2.jpg` },
-    { t: '13:15 · Alpine Solar Noon (+61°)', ev: 'EV 15.0 · ISO 100 · f/11 · 1/250 s', scr: `${P}atelier3d/screens/clmp-iphone.jpg` },
-    { t: '19:48 · Evening Golden Hour (+5°)', ev: 'EV 11.3 · ISO 400 · f/2.8 · 1/1250 s', scr: `${P}atelier3d/screens/clmp-iphone-3.jpg` },
-    { t: '23:20 · Milky Way Galactic Core (28° S)', ev: 'EV −4.0 · ISO 3200 · f/1.8 · 15 s', scr: `${P}atelier3d/screens/clmp-iphone-2.jpg` }
-  ];
-  slider.addEventListener('input', () => {
-    const s = states[Number(slider.value)] || states[3];
-    label.textContent = s.t;
-    exp.textContent = s.ev;
-    img.src = s.scr;
+  document.querySelectorAll('[data-clmp-screen]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-clmp-screen]').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      img.src = `${P}atelier3d/screens/${btn.dataset.clmpScreen}.jpg`;
+    });
   });
 }
 
@@ -817,7 +798,7 @@ window.addEventListener('DOMContentLoaded', () => {
   initFilmLoupe();
   initChordTransposer();
   initWaveDJ();
-  initSolarMeter();
+  initClmpModes();
   initCrownScaler();
   initQrModal();
   initSpotlightModal();

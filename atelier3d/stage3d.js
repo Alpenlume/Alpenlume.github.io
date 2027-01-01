@@ -39,7 +39,6 @@ export class AlpenlumeStage3D {
         <div class="hw-unit hw-mac">
           <div class="real-mac">
             <div class="apple-screen-slot">
-              <video id="hero-mac-vid" muted loop playsinline preload="metadata" hidden></video>
               <img id="hero-mac-img" src="" alt="">
               <div class="apple-glass-sheen"></div>
             </div>
@@ -95,7 +94,6 @@ export class AlpenlumeStage3D {
         <div class="hw-unit hw-iphone">
           <div class="real-iphone">
             <div class="apple-screen-slot">
-              <video id="hero-phone-vid" muted loop playsinline preload="metadata" hidden></video>
               <img id="hero-phone-img" src="" alt="">
               <div class="apple-glass-sheen"></div>
             </div>
@@ -116,9 +114,7 @@ export class AlpenlumeStage3D {
     `;
 
     this.spatialEl = this.root.querySelector('.spatial-stage');
-    this.macVid = this.root.querySelector('#hero-mac-vid');
     this.macImg = this.root.querySelector('#hero-mac-img');
-    this.phoneVid = this.root.querySelector('#hero-phone-vid');
     this.phoneImg = this.root.querySelector('#hero-phone-img');
     this.ipadImg = this.root.querySelector('#hero-ipad-img');
     this.ipadPImg = this.root.querySelector('#hero-ipadp-img');
@@ -127,61 +123,36 @@ export class AlpenlumeStage3D {
     this.watchImg = this.root.querySelector('#hero-watch-img');
   }
 
-  _setScreenMedia(vidEl, imgEl, videoSrc, imgSrc, altText) {
-    imgEl.src = imgSrc || '';
-    imgEl.alt = altText || '';
-    vidEl.classList.remove('is-playing');
-    if (!vidEl._boundPlay) {
-      vidEl._boundPlay = true;
-      vidEl.addEventListener('timeupdate', () => {
-        if (vidEl.currentTime > 0.05 && !vidEl.paused) vidEl.classList.add('is-playing');
-      });
+  // Swap only once the new picture is decoded; hide the previous app's screen meanwhile.
+  _setScreen(imgEl, src, altText) {
+    if (imgEl.dataset.src === (src || '')) return;
+    imgEl.dataset.src = src || '';
+    imgEl.style.opacity = '0';
+    if (!src) {
+      imgEl.removeAttribute('src');
+      imgEl.alt = '';
+      return;
     }
-    if (videoSrc) {
-      if (vidEl.getAttribute('src') !== videoSrc) {
-        vidEl.src = videoSrc;
-      }
-      vidEl.hidden = false;
-      if (this.isVisible) vidEl.play().catch(() => { vidEl.hidden = true; });
-    } else {
-      vidEl.pause();
-      vidEl.hidden = true;
-    }
+    const next = new Image();
+    const show = () => {
+      if (imgEl.dataset.src !== src) return;
+      imgEl.src = src;
+      imgEl.alt = altText;
+      imgEl.style.opacity = '1';
+    };
+    next.src = src;
+    next.decode().then(show, show);
   }
 
   setAppConfig(app) {
     this.currentApp = app;
-
-    this._setScreenMedia(this.phoneVid, this.phoneImg, app.heroPhoneVideo, app.phoneScreen, `${app.name} on iPhone`);
-    if (app.hasMac) {
-      this._setScreenMedia(this.macVid, this.macImg, app.heroMacVideo, app.macScreen, `${app.name} on Mac`);
-    } else {
-      this.macVid.pause();
-    }
-
-    const ipadSrc = app.ipadScreen || app.phoneScreen;
-    if (app.ipadLandscape) {
-      this.ipadImg.src = ipadSrc;
-      this.ipadImg.alt = `${app.name} on iPad Pro`;
-    } else {
-      this.ipadPImg.src = ipadSrc;
-      this.ipadPImg.alt = `${app.name} on iPad Pro`;
-    }
-
-    if (app.duoInnerScreen) {
-      this.duoImg.src = app.duoInnerScreen;
-      this.duoImg.alt = `${app.name} on unfolded iPhone Duo`;
-    }
-    if (app.duoOuterScreen) {
-      this.duoOuterImg.src = app.duoOuterScreen;
-      this.duoOuterImg.alt = `${app.name} on folded iPhone Duo`;
-    }
-
-    if (app.watchScreen) {
-      this.watchImg.src = app.watchScreen;
-      this.watchImg.alt = `${app.name} on Apple Watch`;
-    }
-
+    this._setScreen(this.phoneImg, app.phoneScreen, `${app.name} on iPhone`);
+    this._setScreen(this.macImg, app.hasMac ? app.macScreen : '', `${app.name} on Mac`);
+    this._setScreen(this.ipadImg, app.ipadLandscape ? app.ipadScreen : '', `${app.name} on iPad Pro`);
+    this._setScreen(this.ipadPImg, app.ipadLandscape ? '' : app.ipadScreen, `${app.name} on iPad Pro`);
+    this._setScreen(this.duoImg, app.duoInnerScreen, `${app.name} on unfolded iPhone Duo`);
+    this._setScreen(this.duoOuterImg, app.duoOuterScreen, `${app.name} on folded iPhone Duo`);
+    this._setScreen(this.watchImg, app.watchScreen, `${app.name} on Apple Watch`);
     this._updateLayoutState();
   }
 

@@ -39,7 +39,7 @@
   <link rel="alternate" hreflang="ja" href="https://alpenlume.github.io/ja/index.html">
   <link rel="alternate" hreflang="zh" href="https://alpenlume.github.io/zh/index.html">
   <link rel="alternate" hreflang="x-default" href="https://alpenlume.github.io/index.html">
-  <link rel="stylesheet" href="../atelier3d/styles.css?v=3d12">
+  <link rel="stylesheet" href="../atelier3d/styles.css?v=3d13">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://alpenlume.github.io/#org", "name": "Alpenlume", "url": "https://alpenlume.github.io/", "logo": "https://alpenlume.github.io/apple-touch-icon.png", "email": "alpenlume@gmail.com", "description": "Independent Apple apps for iPhone, iPad, iPhone Duo, Apple Watch and Mac, made in Switzerland. Zero servers, zero accounts, zero subscriptions.", "sameAs": ["https://apps.apple.com/developer/mariusz-maliszewski/id6811557373"]}, {"@type": "WebSite", "@id": "https://alpenlume.github.io/#site", "name": "Alpenlume", "url": "https://alpenlume.github.io/", "inLanguage": "fr", "publisher": {"@id": "https://alpenlume.github.io/#org"}}, {"@type": "ItemList", "name": "Alpenlume Native Apple Applications", "numberOfItems": 10, "itemListElement": [{"@type": "SoftwareApplication", "position": 1, "name": "Photolume Studio", "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "PhotographyApplication", "url": "https://apps.apple.com/app/id6817009464"}, {"@type": "SoftwareApplication", "position": 2, "name": "Pagewright", "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "ProductivityApplication", "url": "https://apps.apple.com/app/id6818439179"}, {"@type": "SoftwareApplication", "position": 3, "name": "Chordstand", "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "MusicApplication", "url": "https://apps.apple.com/app/id6837786529"}, {"@type": "SoftwareApplication", "position": 4, "name": "Wedding Table Studio", "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "LifestyleApplication", "url": "https://apps.apple.com/app/id6832184528"}, {"@type": "SoftwareApplication", "position": 5, "name": "WaveDJ", "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "MusicApplication", "url": "https://apps.apple.com/app/id6849853585"}, {"@type": "SoftwareApplication", "position": 6, "name": "Camera Light Meter Pro", "operatingSystem": "iOS, iPadOS", "applicationCategory": "PhotographyApplication", "url": "https://apps.apple.com/app/id6834418811"}, {"@type": "SoftwareApplication", "position": 7, "name": "Talkquote", "operatingSystem": "iOS, iPadOS", "applicationCategory": "BusinessApplication", "url": "https://apps.apple.com/app/id6813864301"}, {"@type": "SoftwareApplication", "position": 8, "name": "Voucherlume", "operatingSystem": "iOS, iPadOS, watchOS", "applicationCategory": "FinanceApplication", "url": "https://apps.apple.com/app/id6815111987"}, {"@type": "SoftwareApplication", "position": 9, "name": "Clinicday", "operatingSystem": "iOS, iPadOS, watchOS", "applicationCategory": "MedicalApplication", "url": "https://apps.apple.com/app/id6849669245"}, {"@type": "SoftwareApplication", "position": 10, "name": "Noticeday", "operatingSystem": "iOS, iPadOS", "applicationCategory": "FinanceApplication", "url": "https://apps.apple.com/app/id6830159161"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will I be charged automatically when the 3 free days end?", "acceptedAnswer": {"@type": "Answer", "text": "Never. The 3-day trial starts automatically the first time you open the app without asking for a payment card or starting a subscription. After three days the app pauses until you choose to unlock it with a single one-time StoreKit purchase."}}, {"@type": "Question", "name": "How do I restore my purchase on a new iPhone, iPad or Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Your purchase belongs to your Apple Account, not one device. Install the app from the App Store on your new device, open it and tap Restore on the purchase screen — nothing is charged again."}}]}]}</script>
 </head>
 <body data-root="../">
@@ -137,11 +137,6 @@
           </div>
 
           <div id="stage3d-slot" style="width:100%;height:100%;position:relative"></div>
-
-          <div class="drag-badge">
-            <span>⟳</span>
-            <span>Spatial 3D Parallax · Live Video</span>
-          </div>
         </div>
       </div>
 
@@ -205,7 +200,7 @@
             <div class="workbench-composite" data-tilt3d style="margin-top:22px">
               <div class="real-mac">
                 <div class="apple-screen-slot">
-                  <img src="../dc/media/studio/wipe.jpg" alt="" loading="lazy"><video src="../dc/media/video/filmlume-studio.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                  <img src="../dc/media/studio/crop.jpg" alt="Photolume Studio on Mac" loading="lazy">
                   <div class="apple-glass-sheen"></div>
                 </div>
                 <img class="apple-bezel-overlay" src="../atelier3d/bezels/laptop.png" alt="" loading="lazy">
@@ -213,7 +208,7 @@
               <div class="floating-iphone">
                 <div class="real-iphone">
                   <div class="apple-screen-slot">
-                    <img src="../dc/shots/filmlume-32-wheels.jpg" alt="Photolume Studio colour wheels on iPhone" loading="lazy">
+                    <img src="../atelier3d/screens/photolume-iphone.jpg" alt="Photolume Studio on iPhone" loading="lazy">
                   <div class="apple-glass-sheen"></div>
                   </div>
                   <img class="apple-bezel-overlay" src="../atelier3d/bezels/phone.png" alt="" loading="lazy">
@@ -279,7 +274,7 @@
             <div class="workbench-composite" data-tilt3d>
               <div class="real-mac">
                 <div class="apple-screen-slot">
-                  <img id="pw-mac-screen" src="../dc/media/pagewright-mac/screen-2.jpg" alt="Pagewright on Space Black Mac" loading="lazy">
+                  <img id="pw-mac-screen" src="../atelier3d/screens/pagewright-mac-write.jpg" alt="Pagewright on Space Black Mac" loading="lazy">
                   <div class="apple-glass-sheen"></div>
                 </div>
                 <img class="apple-bezel-overlay" src="../atelier3d/bezels/laptop.png" alt="" loading="lazy">
@@ -308,7 +303,7 @@
               <div class="floating-iphone">
                 <div class="real-iphone">
                   <div class="apple-screen-slot">
-                    <img src="../dc/shots/chordstand-01-song.jpg" alt="" loading="lazy"><video src="../dc/media/video/chordstand.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                    <img src="../dc/shots/chordstand-01-song.jpg" alt="Chordstand on iPhone" loading="lazy">
                   <div class="apple-glass-sheen"></div>
                   </div>
                   <img class="apple-bezel-overlay" src="../atelier3d/bezels/phone.png" alt="" loading="lazy">
@@ -387,7 +382,7 @@
             <div class="workbench-composite" data-tilt3d>
               <div class="real-mac">
                 <div class="apple-screen-slot">
-                  <img src="../dc/media/vowtable-mac/win-3-overview.jpg" alt="" loading="lazy"><video src="../dc/media/video/vowtable-mac.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                  <img src="../dc/media/vowtable-mac/win-1-room.jpg" alt="Wedding Table Studio on Mac" loading="lazy">
                   <div class="apple-glass-sheen"></div>
                 </div>
                 <img class="apple-bezel-overlay" src="../atelier3d/bezels/laptop.png" alt="" loading="lazy">
@@ -395,7 +390,7 @@
               <div class="floating-iphone">
                 <div class="real-iphone">
                   <div class="apple-screen-slot">
-                    <img src="../dc/shots/vowtable-03-overview.jpg" alt="" loading="lazy"><video src="../dc/media/video/vowtable.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                    <img src="../dc/shots/vowtable-01-room.jpg" alt="Wedding Table Studio on iPhone" loading="lazy">
                   <div class="apple-glass-sheen"></div>
                   </div>
                   <img class="apple-bezel-overlay" src="../atelier3d/bezels/phone.png" alt="" loading="lazy">
@@ -521,12 +516,10 @@
               Know the light before you leave home: scrub every minute of the day for sun azimuth, golden hour, blue hour and Milky Way core visibility with ready-to-shoot film settings. On location, overlay live sky paths onto your camera and map tonal zones for colour negative, B&amp;W or slide film.
             </p>
 
-            <div class="solar-lab" aria-label="Interactive Sun Elevation & Film Exposure Calculator">
-              <div class="solar-readout-row">
-                <span id="solar-moment" class="solar-moment-name">19:48 · Evening Golden Hour (+5°)</span>
-                <span id="solar-exp" class="solar-exposure">EV 11.3 · ISO 400 · f/2.8 · 1/1250 s</span>
-              </div>
-              <input id="solar-slider" class="solar-slider" type="range" min="0" max="4" step="1" value="3" aria-label="Time of day">
+            <div class="mode-pills-inline" role="group" aria-label="Screens of Camera Light Meter Pro">
+              <button type="button" class="active" data-clmp-screen="clmp-iphone">Light meter</button>
+              <button type="button" data-clmp-screen="clmp-iphone-2">Shadow &amp; highlight</button>
+              <button type="button" data-clmp-screen="clmp-iphone-3">Exposure map</button>
             </div>
 
             <div class="store-row">
@@ -544,7 +537,7 @@
           <div class="clmp-devices" data-tilt3d>
             <div class="real-iphone">
               <div class="apple-screen-slot">
-                <img id="clmp-phone-img" src="../atelier3d/screens/clmp-iphone-3.jpg" alt="Camera Light Meter Pro Zone Map on iPhone" loading="lazy">
+                <img id="clmp-phone-img" src="../atelier3d/screens/clmp-iphone.jpg" alt="Camera Light Meter Pro on iPhone" loading="lazy">
                   <div class="apple-glass-sheen"></div>
               </div>
               <img class="apple-bezel-overlay" src="../atelier3d/bezels/phone.png" alt="" loading="lazy">
@@ -632,7 +625,7 @@
               <div id="voucher-watch-pip" class="watch-floating">
                 <div class="real-watch">
                   <div class="apple-screen-slot">
-                    <img src="../img/voucherlume-watch.jpg" alt="Voucherlume barcode on Apple Watch" loading="lazy">
+                    <img src="../atelier3d/screens/voucherlume-watch.jpg" alt="Voucherlume barcode on Apple Watch" loading="lazy">
                   </div>
                   <img class="apple-bezel-overlay" src="../atelier3d/bezels/watch.png" alt="" loading="lazy">
                 </div>
@@ -668,7 +661,7 @@
             <div class="watch-pair" data-tilt3d>
               <div class="real-iphone">
                 <div class="apple-screen-slot">
-                  <img src="../dc/shots/clinicday-01-found.jpg" alt="Clinicday on iPhone" loading="lazy">
+                  <img src="../atelier3d/screens/clinicday-iphone.jpg" alt="Clinicday on iPhone" loading="lazy">
                   <div class="apple-glass-sheen"></div>
                 </div>
                 <img class="apple-bezel-overlay" src="../atelier3d/bezels/phone.png" alt="" loading="lazy">
@@ -844,6 +837,6 @@
     </div>
   </div>
 
-  <script type="module" src="../atelier3d/app.js?v=3d12"></script>
+  <script type="module" src="../atelier3d/app.js?v=3d13"></script>
 </body>
 </html>
